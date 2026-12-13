@@ -48,9 +48,99 @@ tbody tr:hover td,tbody tr:hover th[scope=row]{background:#FAFAFB;}</style>
 @media(max-width:700px){.choose-heading{grid-template-columns:1fr;gap:24px}.choose-kicker{margin-bottom:18px}.choose-intro{gap:16px}.choose-card{padding:24px;border-radius:20px}.choose-card p{font-size:17px}}
 @media(max-width:540px){.choose-grid{grid-template-columns:minmax(0,1fr)}.choose-bubble{font-size:22px}.choose-plan-name{font-size:30px}}
 </style>
+<style>
+/* Pricing: align content with the navigation's brand and CTA edges. */
+.pricing-page{--pricing-gutter:calc(clamp(16px,4vw,48px) + 1px);--pricing-section-y:clamp(36px,5vw,72px)}
+.pricing-page>header,.pricing-page>section,.pricing-page>footer{min-width:0;max-width:100%;padding-inline:var(--pricing-gutter)!important}
+.pricing-page>section,.pricing-page>header{padding-block:var(--pricing-section-y)!important}
+.pricing-page>header{padding-block:clamp(54px,7vw,100px)!important;gap:22px!important}
+.pricing-page>header h1{font-size:clamp(36px,5.3vw,76px)!important;line-height:1.06!important;max-width:100%;text-wrap:balance}
+.pricing-page>header p{font-size:clamp(16px,1.35vw,19px)!important}
+.pricing-page>header a,.pricing-page #plans a,.pricing-page #faq>div:first-child>a,.pricing-page #contact>a{padding:13px 20px!important;font-size:15px!important}
+.pricing-page #plans{gap:24px!important}
+.pricing-page #plans>div:first-of-type{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
+.pricing-page #plans article{min-width:0;padding:clamp(18px,2vw,28px)!important;gap:18px!important}
+.pricing-page #plans article>div:first-child{flex-wrap:wrap;gap:8px!important}
+.pricing-page #plans article h3{font-size:14px!important}
+.pricing-page #plans article>div:first-child>span{font-size:11px!important;padding:5px 8px!important}
+.pricing-page #plans article>p{font-size:15px!important;min-height:66px!important}
+.pricing-page #plans article span[style*="font-size:64px"]{font-size:clamp(42px,4vw,54px)!important}
+.pricing-page #plans article span[style*="font-size:20px"]{font-size:17px!important}
+.pricing-page #plans article span[style*="font-size:16px"]{font-size:14px!important}
+.pricing-page #plans article>div[style*="border-top"]{font-size:12px!important;padding:12px 0!important;overflow-wrap:anywhere}
+.pricing-page #plans article>ul{gap:11px!important}
+.pricing-page #plans article li{font-size:15px!important;gap:10px!important}
+.pricing-page #plans article>span{font-size:11px!important;padding:8px 10px!important}
+.pricing-page #custom{padding:24px!important;gap:18px 28px!important}
+.pricing-page #custom>div{min-width:0}
+.pricing-page #custom p{font-size:clamp(19px,1.8vw,23px)!important}
+.pricing-page #compare,.pricing-page #faq{gap:32px!important}
+.pricing-page #compare h2,.pricing-page #faq h2,.pricing-page .choose-heading h2{font-size:clamp(32px,4vw,56px)!important;line-height:1.08!important}
+.pricing-page #compare>div,.pricing-page #compare details,.pricing-page #compare details>div{min-width:0;max-width:100%}
+.pricing-page #compare>div:first-child{gap:18px 32px!important}
+.pricing-page #compare p{font-size:16px!important}
+.pricing-page #compare table{min-width:660px!important}
+.pricing-page #compare th,.pricing-page #compare td{padding:14px 16px!important;font-size:14px!important;overflow-wrap:break-word}
+.pricing-page #compare thead th{font-size:12px!important}
+.pricing-page #compare .cat>summary{padding:15px 16px!important}
+.pricing-page #addons>summary{padding:16px 0!important}
+.pricing-page #addons>summary>span{min-width:0}
+.pricing-page #addons>summary>span[style*="padding:0 24px"]{padding-inline:16px!important}
+.pricing-page .pricing-choose{gap:clamp(28px,3.5vw,44px)}
+.pricing-page .choose-heading{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 40px}
+.pricing-page .choose-kicker{margin-bottom:16px}
+.pricing-page .choose-intro{gap:16px}
+.pricing-page .choose-intro p{font-size:17px}
+.pricing-page .choose-intro a{font-size:15px;padding:13px 20px}
+.pricing-page .choose-grid{gap:14px}
+.pricing-page .choose-card{padding:clamp(16px,1.7vw,24px);gap:18px;border-radius:18px}
+.pricing-page .choose-bubble{padding:14px 16px;font-size:clamp(17px,1.5vw,21px);line-height:1.35}
+.pricing-page .choose-card p{font-size:15px;line-height:1.55}
+.pricing-page .choose-card-bottom{padding-top:16px}
+.pricing-page .choose-plan-label{font-size:11px}
+.pricing-page .choose-plan-name{font-size:clamp(23px,2vw,29px)}
+.pricing-page .choose-plan-name>span:first-child{min-width:0;overflow-wrap:anywhere}
+.pricing-page .choose-plan-arrow{font-size:22px}
+.pricing-page .pricing-extra{gap:20px!important;padding-block:clamp(30px,4vw,52px)!important}
+.pricing-page .pricing-extra p{font-size:clamp(22px,2.5vw,34px)!important;max-width:100%}
+.pricing-page #faq>div:last-child{gap:0 36px!important}
+.pricing-page #faq summary{font-size:18px!important;padding:20px 0!important;gap:14px!important}
+.pricing-page #faq details p{font-size:16px!important;margin-bottom:20px!important}
+.pricing-page #contact{padding-block:clamp(54px,7vw,96px)!important;gap:24px!important}
+.pricing-page #contact h2{font-size:clamp(36px,4.5vw,64px)!important;line-height:1.06!important}
+.pricing-page>footer{padding-top:clamp(40px,5vw,72px)!important;gap:clamp(32px,5vw,72px)!important}
+.pricing-page>footer>div:first-child{gap:32px!important}
+.pricing-page>footer a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(max-width:1050px){.pricing-page .choose-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+ .pricing-page #plans>div:first-of-type{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .pricing-page #plans article:last-child{grid-column:1/-1}
+ .pricing-page #plans article>p{min-height:0!important}
+ .pricing-page #faq>div:last-child{grid-template-columns:minmax(0,1fr)!important}
+ .pricing-page #faq>div:last-child>div+div{border-top:0!important}
+ .pricing-page #compare>div:first-child{grid-template-columns:minmax(0,1fr)!important}
+}
+@media(max-width:700px){
+ .pricing-page{--pricing-gutter:13px;--pricing-section-y:36px}
+ .pricing-page .choose-heading{grid-template-columns:minmax(0,1fr);gap:18px}
+ .pricing-page #plans>div:first-of-type{grid-template-columns:minmax(0,1fr)!important}
+ .pricing-page #plans article{padding:20px!important}
+ .pricing-page #plans article:last-child{grid-column:auto}
+ .pricing-page #compare,.pricing-page #faq{gap:24px!important}
+ .pricing-page #compare>div[style*="overflow:hidden"]{width:100%}
+ .pricing-page #compare table{min-width:600px!important}
+ .pricing-page #compare th,.pricing-page #compare td{padding:12px!important}
+ .pricing-page>footer>div:first-child{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px!important}
+ .pricing-page>footer>div:first-child>div:last-child{grid-column:1/-1!important}
+ .pricing-page>footer>div:last-child{gap:12px!important}
+ .pricing-page>footer>div:last-child>div{gap:20px!important;margin-left:0!important}
+}
+@media(max-width:540px){.pricing-page .choose-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:360px){.pricing-page{--pricing-gutter:11px}}
+</style>
 </head>
 <body>
-<div style="background:#F4F4F5;color:#0B0B0C;padding:12px;display:flex;flex-direction:column;gap:12px">
+<div class="pricing-page" style="background:#F4F4F5;color:#0B0B0C;padding:12px;display:flex;flex-direction:column;gap:12px">
 
   <div class="site-nav" role="navigation" aria-label="Navegación principal" style="position:sticky;top:12px;z-index:10;background:rgba(244,244,245,0.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:14px;padding:14px clamp(16px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:0 1px 0 rgba(11,11,12,0.04)">
     <a href="/" style="display:flex;align-items:center;gap:8px"><svg width="26" height="26" viewBox="0 0 48 48"><rect x="12" y="6" width="9" height="36" rx="4.5" fill="#0B0B0C"></rect><rect x="27" y="14" width="9" height="28" rx="4.5" fill="#D9572B"></rect></svg><span style="font-size:24px;font-weight:600;letter-spacing:-0.05em">afterall</span></a>
@@ -172,7 +262,7 @@ tbody tr:hover td,tbody tr:hover th[scope=row]{background:#FAFAFB;}</style>
     </div>
   </section>
 
-  <section style="position:relative;overflow:hidden;border-radius:24px;background:#0B0B0C;color:#F4F4F5;padding:clamp(48px,6vw,80px) clamp(24px,5vw,72px);display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end">
+  <section class="pricing-extra" style="position:relative;overflow:hidden;border-radius:24px;background:#0B0B0C;color:#F4F4F5;padding:clamp(48px,6vw,80px) clamp(24px,5vw,72px);display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end">
     <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 35% 120% at 15% 130%,rgba(232,103,60,0.6),transparent 70%),radial-gradient(ellipse 35% 130% at 52% 135%,rgba(123,79,208,0.7),transparent 70%),radial-gradient(ellipse 30% 120% at 90% 130%,rgba(47,143,176,0.55),transparent 70%)"></div>
     <p style="position:relative;margin:0;font-size:clamp(28px,3.2vw,44px);font-weight:500;letter-spacing:-0.035em;line-height:1.12">¿Necesitas más conversaciones?<br><span style="color:#B4B4BC">Suma 500 extra por UF 2,4 al mes y sigue con tu plan.</span></p>
     <a href="#addons" style="position:relative;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em;color:#F59A73">VER ADICIONALES →</a>
