@@ -78,3 +78,32 @@ html{scroll-behavior:smooth}body{overflow-x:hidden}img{max-width:100%}section[id
 .footer-brand-content .footer-logo{width:clamp(22px,6.5vw,125px)!important;height:clamp(44px,13vw,250px)!important;flex:none;display:block}
 @media(max-width:700px){.footer-brand-content{padding-inline:13px!important}.footer-brand-content .footer-logo{width:clamp(20px,6.5vw,45px)!important;height:clamp(40px,13vw,90px)!important}}
 @media(max-width:360px){.footer-brand-content{padding-inline:11px!important}}
+
+
+/* Shared page frame and editorial gutter, based on Mostly's 6vw / 112px rhythm. */
+.site-shell{
+ --site-frame:clamp(12px,2.5vw,48px);
+ --site-gutter:clamp(24px,6vw,112px);
+ --site-inner:calc(var(--site-gutter) - var(--site-frame));
+ --pricing-gutter:var(--site-inner)!important;
+ --solution-gutter:var(--site-inner)!important;
+ width:100%;min-width:0;padding-inline:var(--site-frame)!important;
+}
+body>.site-shell>.site-nav{padding-inline:var(--site-inner)!important}
+body>.site-shell>:is(header,main,section:not(#contact),footer),
+body>.site-shell>:is(#education,#b2b,#b2c,.home-hero,.industries-hero),
+body>.site-shell>div[style^="padding:0 "],
+body>.site-shell.pricing-page>#contact{
+ min-width:0;max-width:100%;padding-inline:var(--site-inner)!important;
+}
+body>.site-shell>section[style*="margin:0 clamp(0px,4vw,64px)"]{margin-inline:0!important}
+body>.site-shell .footer-brand-content{padding-inline:var(--site-inner)!important}
+body>.site-shell>section#contact>div:first-child:not(.footer-brand-content){padding-inline:var(--site-inner)!important}
+body>.site-shell>.site-nav>a:first-child{min-width:0}
+body>.site-shell>.site-nav>a:first-child svg{flex:none}
+body>.site-shell>section[style*="display:grid"]>div{min-width:0}
+@media(max-width:700px){
+ .site-shell{--site-frame:10px;--site-gutter:24px}
+ body>.site-shell>.site-nav{padding-inline:var(--site-inner)!important}
+}
+@media(max-width:360px){.site-shell{--site-frame:8px;--site-gutter:20px}}
