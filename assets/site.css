@@ -107,3 +107,7 @@ body>.site-shell>section[style*="display:grid"]>div{min-width:0}
  body>.site-shell>.site-nav{padding-inline:var(--site-inner)!important}
 }
 @media(max-width:360px){.site-shell{--site-frame:8px;--site-gutter:20px}}
+
+/* Shared footer email hover */
+#footer a[href^="mailto:"]{transition:color .25s ease,text-decoration-color .25s ease}
+#footer a[href^="mailto:"]:is(:hover,:focus-visible){color:#F07A4A!important;text-decoration-color:#F07A4A!important}
