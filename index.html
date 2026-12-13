@@ -122,12 +122,13 @@ section[aria-labelledby="data-t"] div[style*="height:150px"]{height:180px!import
 section[aria-labelledby="ind-t"] .icard{min-height:365px!important;gap:30px!important;padding:24px!important}
 section[aria-labelledby="ind-t"] .icard span[style*="font-size:clamp(36px"]{font-size:clamp(30px,3vw,42px)!important}
 #contact{padding-block:clamp(64px,8vw,112px)!important}
-footer{max-width:var(--home-max);width:100%;margin-inline:auto;padding:clamp(48px,6vw,80px) var(--home-gutter) 32px!important;gap:clamp(36px,5vw,72px)!important}
+footer{max-width:var(--home-max);width:100%;margin-inline:auto;padding:clamp(64px,8vw,112px) var(--home-gutter) 40px!important;gap:clamp(48px,7vw,104px)!important}
 footer>div:first-child{grid-template-columns:1fr 1fr 2fr!important;gap:24px!important}
 footer>div:first-child>div:last-child{grid-column:auto!important}
 footer>div:first-child>div{font-size:16px!important}
-footer>div[aria-hidden="true"]>svg{width:clamp(40px,11vw,165px)!important;height:clamp(40px,11vw,165px)!important}
-footer>div[aria-hidden="true"]>span{font-size:clamp(46px,15vw,210px)!important}
+footer>div[aria-hidden="true"]{container-type:inline-size;gap:2.5%!important;align-items:center!important;width:100%}
+footer>div[aria-hidden="true"]>svg{width:13%!important;height:auto!important;aspect-ratio:2/3;flex:none}
+footer>div[aria-hidden="true"]>span{font-size:clamp(52px,22vw,380px)!important;font-size:29cqw!important;white-space:nowrap;flex:none;line-height:.9!important;padding-right:.025em!important}
 footer a[href^="mailto:"]{font-size:clamp(23px,3vw,40px)!important;overflow-wrap:anywhere}
 @media(min-width:1000px){#rail{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible!important}#rail .pcard{width:100%!important}section[aria-labelledby="prod-t"] button.arrow{display:none!important}}
 @media(max-width:999px){header>div[style*="display:grid"]{grid-template-columns:minmax(0,1fr)!important}header div[style*="max-width:560px"]{justify-self:center!important}section[aria-labelledby="como-t"]>div:last-child{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))!important}#rail .pcard{width:min(400px,82vw)!important}}
@@ -158,7 +159,8 @@ section[aria-labelledby="ind-t"] .icard{min-height:330px!important}
 section[aria-labelledby="prod-t"] button.arrow{width:42px!important;height:42px!important}
 footer>div:first-child{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 footer>div:first-child>div:last-child{grid-column:1/-1!important}
-footer>div[aria-hidden="true"]{gap:10px!important}
+footer>div[aria-hidden="true"]{gap:2.5%!important}
+footer{padding-block:56px 28px!important;gap:48px!important}
 }
 @media(max-width:360px){:root{--home-gutter:18px}.pnav.site-nav>a:first-child{font-size:17px!important}.pnav.site-nav .nav-demo>a{padding:8px!important}header .hm.h6{font-size:10px!important}}
 @media(prefers-reduced-motion:reduce){.fill{transform:none!important}.draw{stroke-dashoffset:0!important}.seg0{transform:scaleX(1)!important}}
@@ -355,7 +357,7 @@ footer>div[aria-hidden="true"]{gap:10px!important}
       <div style="display:flex;flex-direction:column;gap:14px;font-size:19px"><span style="font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:0.06em;color:#8E8E96;margin-bottom:8px">SOLUTIONS</span><a href="/solutions/ai-agents">AI Agents</a><a href="/solutions/automation">Automation</a><a href="/solutions/systems">Systems</a></div>
       <div style="grid-column:span 2;min-width:0;display:flex;flex-direction:column;gap:16px"><a href="mailto:ai@lowsignal.cl" style="font-size:clamp(28px,3.4vw,48px);font-weight:500;letter-spacing:-0.03em;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px;color:#F4F4F5">↳ ai@lowsignal.cl</a><div style="display:flex;gap:14px;font-size:19px"><a href="https://www.linkedin.com/company/afterall-ai/" target="_blank" rel="noopener">LinkedIn</a><span style="color:#5E5E66">/</span><a href="https://www.instagram.com/afterall.cl" target="_blank" rel="noopener">Instagram</a></div></div>
     </div>
-    <div aria-hidden="true" style="display:flex;align-items:center;gap:clamp(12px,2vw,32px);min-width:0"><svg style="width:clamp(90px,15vw,250px);height:clamp(90px,15vw,250px);flex:none" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ftG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F07A4A"></stop><stop offset="0.5" stop-color="#D9577E"></stop><stop offset="1" stop-color="#8E63E0"></stop></linearGradient></defs><rect x="12" y="6" width="9" height="36" rx="4.5" fill="#F4F4F5"></rect><rect x="27" y="14" width="9" height="28" rx="4.5" fill="url(#ftG)"></rect></svg><span style="font-size:clamp(90px,17vw,300px);font-weight:600;letter-spacing:-0.065em;line-height:0.9;padding:0 0.05em 0.12em 0;margin-top:-0.12em;background:linear-gradient(90deg,#F07A4A 0%,#D9577E 45%,#8E63E0 80%,#2F8FB0 100%);-webkit-background-clip:text;background-clip:text;color:transparent">afterall</span></div>
+    <div aria-hidden="true" style="display:flex;align-items:center;gap:clamp(12px,2vw,32px);min-width:0"><svg style="width:clamp(90px,15vw,250px);height:clamp(90px,15vw,250px);flex:none" viewBox="12 6 24 36" aria-hidden="true"><defs><linearGradient id="ftG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F07A4A"></stop><stop offset="0.5" stop-color="#D9577E"></stop><stop offset="1" stop-color="#8E63E0"></stop></linearGradient></defs><rect x="12" y="6" width="9" height="36" rx="4.5" fill="#F4F4F5"></rect><rect x="27" y="14" width="9" height="28" rx="4.5" fill="url(#ftG)"></rect></svg><span style="font-size:clamp(90px,17vw,300px);font-weight:600;letter-spacing:-0.065em;line-height:0.9;padding:0 0.05em 0.12em 0;margin-top:-0.12em;background:linear-gradient(90deg,#F07A4A 0%,#D9577E 45%,#8E63E0 80%,#2F8FB0 100%);-webkit-background-clip:text;background-clip:text;color:transparent">afterall</span></div>
     <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:0.06em;color:#8E8E96"><span>© AFTERALL, UNA PARTE DE LOW, 2026</span><div style="display:flex;gap:32px"><a href="/privacy">PRIVACIDAD</a><a href="/terms">TÉRMINOS</a></div></div>
   </footer>
 </div>
