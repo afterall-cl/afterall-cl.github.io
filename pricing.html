@@ -19,6 +19,35 @@ tbody tr:hover td,tbody tr:hover th[scope=row]{background:#FAFAFB;}</style>
 <meta property="og:description" content="Planes de agentes de IA de afterall: Esencial, Responde, Resuelve y A medida. Valores en UF + IVA.">
 <meta property="og:url" content="https://afterall.cl/pricing">
 <style>@media(max-width:700px){#addons>summary{grid-template-columns:minmax(0,1fr) auto!important}#addons>summary>span:nth-child(2),#addons>summary>span:nth-child(3){display:none}#addons>summary>span:last-child{padding:0 16px!important}#addons>summary>span:first-child{padding:0 16px!important}} #addons{scroll-margin-top:110px}</style>
+<style>
+.pricing-choose{position:relative;isolation:isolate;overflow:hidden;background:#0B0B0C;color:#F4F4F5;border-radius:24px;padding:clamp(48px,7vw,96px) clamp(16px,4vw,48px);display:flex;flex-direction:column;gap:clamp(40px,5vw,72px)}
+.pricing-choose:before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:radial-gradient(ellipse 35% 35% at 10% 110%,rgba(232,103,60,.28),transparent 75%),radial-gradient(ellipse 38% 40% at 55% 115%,rgba(123,79,208,.25),transparent 75%),radial-gradient(ellipse 35% 36% at 95% 110%,rgba(47,143,176,.20),transparent 75%)}
+.choose-heading{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end}
+.choose-kicker,.choose-plan-label{font:400 13px/1.4 'Geist Mono',monospace;letter-spacing:.12em;color:#B4B4BC}
+.choose-kicker{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.choose-kicker:before{content:"";width:10px;height:10px;border-radius:2px;background:#D9572B;flex:none}
+.choose-heading h2{margin:0;font-size:clamp(40px,5.3vw,78px);font-weight:500;letter-spacing:-.055em;line-height:1.04}
+.choose-gradient{background:linear-gradient(90deg,#F07A4A,#D9577E 55%,#8E63E0);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.choose-intro{display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.choose-intro p{margin:0;color:#B4B4BC;font-size:clamp(17px,1.65vw,21px);line-height:1.5}
+.choose-intro a{display:inline-flex;align-items:center;gap:10px;background:#F4F4F5;color:#0B0B0C;border-radius:10px;padding:16px 24px;font-size:16px;font-weight:600;transition:background .25s,color .25s,transform .25s,box-shadow .25s}
+.choose-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.choose-card{display:flex;flex-direction:column;min-width:0;padding:clamp(18px,2.4vw,34px);gap:clamp(20px,2.2vw,30px);border:1px solid #353537;border-radius:24px;background:rgba(255,255,255,.045);transition:transform .25s,border-color .25s,background .25s;color:#F4F4F5;text-decoration:none}
+.choose-card:hover,.choose-card:focus-visible{transform:translateY(-4px);border-color:#A3A3AA;background:rgba(255,255,255,.075);color:#F4F4F5}
+.choose-card--featured{border-color:rgba(240,122,74,.65)}
+.choose-card--featured:hover,.choose-card--featured:focus-visible{border-color:#F07A4A}
+.choose-bubble{display:block;background:#F4F4F5;color:#0B0B0C;border-radius:18px 18px 18px 4px;padding:18px 20px;font-size:clamp(18px,1.72vw,25px);font-weight:600;letter-spacing:-.025em;line-height:1.32;overflow-wrap:break-word}
+.choose-card--featured .choose-bubble{background:linear-gradient(110deg,#F07A4A,#D9577E 53%,#8E63E0);color:#fff;box-shadow:0 14px 36px rgba(217,87,126,.26)}
+.choose-card p{margin:0;color:#B4B4BC;font-size:clamp(16px,1.45vw,20px);line-height:1.55}
+.choose-card-bottom{margin-top:auto;padding-top:22px;border-top:1px solid #363639;display:flex;flex-direction:column;gap:8px}
+.choose-plan-name{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:clamp(25px,2.65vw,38px);font-weight:500;letter-spacing:-.045em;line-height:1.15}
+.choose-plan-arrow{font-size:26px;line-height:1;flex:none;color:#F4F4F5;transition:transform .25s}
+.choose-card:hover .choose-plan-arrow{transform:translateX(4px)}
+#plan-essential,#plan-respond,#plan-resolve,#custom{scroll-margin-top:115px}
+@media(max-width:1050px){.choose-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.choose-card{padding:28px}.choose-bubble{font-size:22px}.choose-card p{font-size:18px}}
+@media(max-width:700px){.choose-heading{grid-template-columns:1fr;gap:24px}.choose-kicker{margin-bottom:18px}.choose-intro{gap:16px}.choose-card{padding:24px;border-radius:20px}.choose-card p{font-size:17px}}
+@media(max-width:540px){.choose-grid{grid-template-columns:minmax(0,1fr)}.choose-bubble{font-size:22px}.choose-plan-name{font-size:30px}}
+</style>
 </head>
 <body>
 <div style="background:#F4F4F5;color:#0B0B0C;padding:12px;display:flex;flex-direction:column;gap:12px">
@@ -43,7 +72,7 @@ tbody tr:hover td,tbody tr:hover th[scope=row]{background:#FAFAFB;}</style>
   <section id="plans" aria-labelledby="plans-t" style="padding:clamp(56px,7vw,96px) clamp(16px,4vw,48px);display:flex;flex-direction:column;gap:32px">
     <h2 id="plans-t" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Planes</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;align-items:stretch">
-      <article style="position:relative;background:#FFFFFF;border:1px solid #D4D4D8;border-radius:20px;padding:32px 28px;display:flex;flex-direction:column;gap:24px;">
+      <article id="plan-essential" style="position:relative;background:#FFFFFF;border:1px solid #D4D4D8;border-radius:20px;padding:32px 28px;display:flex;flex-direction:column;gap:24px;">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:28px"><h3 style="margin:0;font-family:'Geist Mono',monospace;font-size:15px;font-weight:500;letter-spacing:0.12em">ESENCIAL</h3><span style="background:#0B0B0C;color:#FFFFFF;border-radius:6px;padding:6px 10px;font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:0.08em">NUEVO</span></div>
         <p style="margin:0;font-size:16px;line-height:1.5;color:#4A4A52;min-height:72px">Para partir: un agente estándar que responde con la información de tu negocio y deriva a una persona.</p>
         <div style="display:flex;flex-direction:column;gap:8px">
@@ -55,7 +84,7 @@ tbody tr:hover td,tbody tr:hover th[scope=row]{background:#FAFAFB;}</style>
         <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px"><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>1 canal (suma un segundo por UF 0,6/mes)</span></li><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>1 solicitud de cambios al mes, solo de información</span></li><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>Responde con la información de tu negocio</span></li><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>Deriva a una persona cuando hace falta</span></li><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>Agente estándar</span></li></ul>
         <a href="#contact" class="hover-gradient" style="margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;background:#0B0B0C;color:#F4F4F5;border-radius:10px;padding:16px 24px;font-size:16px;font-weight:600;transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease,border-color .25s ease">Agendar demo <span aria-hidden="true">→</span></a>
       </article>
-      <article style="position:relative;background:#FFFFFF;border:1px solid #D4D4D8;border-radius:20px;padding:32px 28px;display:flex;flex-direction:column;gap:24px;">
+      <article id="plan-respond" style="position:relative;background:#FFFFFF;border:1px solid #D4D4D8;border-radius:20px;padding:32px 28px;display:flex;flex-direction:column;gap:24px;">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:28px"><h3 style="margin:0;font-family:'Geist Mono',monospace;font-size:15px;font-weight:500;letter-spacing:0.12em">RESPONDE</h3></div>
         <p style="margin:0;font-size:16px;line-height:1.5;color:#4A4A52;min-height:72px">Un agente adaptado a tu negocio, que responde con tu información y deriva a una persona.</p>
         <div style="display:flex;flex-direction:column;gap:8px">
@@ -67,7 +96,7 @@ tbody tr:hover td,tbody tr:hover th[scope=row]{background:#FAFAFB;}</style>
         <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px"><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>1 canal</span></li><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>1 solicitud de cambios al mes</span></li><li style="display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.45;color:#1C1C1F"><span aria-hidden="true" style="flex:none;width:8px;height:8px;border-radius:2px;background:#B4B4BC;margin-top:8px"></span><span>Agente adaptado a tu negocio</span></li></ul>
         <a href="#contact" class="hover-gradient" style="margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;background:#0B0B0C;color:#F4F4F5;border-radius:10px;padding:16px 24px;font-size:16px;font-weight:600;transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease,border-color .25s ease">Agendar demo <span aria-hidden="true">→</span></a>
       </article>
-      <article style="position:relative;background:#FFFFFF;border:2px solid #D9572B;border-radius:20px;padding:32px 28px;display:flex;flex-direction:column;gap:24px;box-shadow:0 30px 80px rgba(217,87,126,0.16);">
+      <article id="plan-resolve" style="position:relative;background:#FFFFFF;border:2px solid #D9572B;border-radius:20px;padding:32px 28px;display:flex;flex-direction:column;gap:24px;box-shadow:0 30px 80px rgba(217,87,126,0.16);">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:28px"><h3 style="margin:0;font-family:'Geist Mono',monospace;font-size:15px;font-weight:500;letter-spacing:0.12em">RESUELVE</h3><span style="background:#D9572B;color:#FFFFFF;border-radius:6px;padding:6px 10px;font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:0.08em">RECOMENDADO</span></div>
         <p style="margin:0;font-size:16px;line-height:1.5;color:#4A4A52;min-height:72px">Un agente que además resuelve: agenda, consulta pedidos o escribe en tu CRM.</p>
         <div style="display:flex;flex-direction:column;gap:8px">
@@ -114,14 +143,32 @@ tbody tr:hover td,tbody tr:hover th[scope=row]{background:#FAFAFB;}</style>
   </section>
 
 
-  <section aria-labelledby="choose-t" style="background:#FFFFFF;border-radius:24px;padding:clamp(48px,7vw,96px) clamp(16px,4vw,48px);display:flex;flex-direction:column;gap:56px">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 64px;align-items:end">
-      <div style="display:flex;flex-direction:column;gap:20px"><span style="display:inline-flex;align-items:center;gap:12px;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em;color:#4A4A52"><span style="width:10px;height:10px;border-radius:2px;background:#D9572B"></span>CUÁL ELEGIR</span><h2 id="choose-t" style="margin:0;font-size:clamp(40px,5vw,72px);font-weight:500;letter-spacing:-0.04em;line-height:1">Elige según lo que necesitas resolver</h2></div>
-      <div style="display:flex;flex-direction:column;gap:20px;align-items:flex-start"><p style="margin:0;font-size:18px;line-height:1.55;color:#4A4A52">¿No sabes cuál te sirve? Conversémoslo.</p><a href="#contact" class="hover-gradient" style="display:inline-flex;align-items:center;gap:10px;border:1px solid #C4C4CB;color:#0B0B0C;border-radius:10px;padding:15px 24px;font-size:16px;font-weight:600;background:#FFFFFF;transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease,border-color .25s ease">Pedir un diagnóstico <span aria-hidden="true">→</span></a></div>
+  <section class="pricing-choose" aria-labelledby="choose-t">
+    <div class="choose-heading">
+      <div><span class="choose-kicker">CUÁL ELEGIR</span><h2 id="choose-t">¿Qué necesitas<br><span class="choose-gradient">resolver?</span></h2></div>
+      <div class="choose-intro"><p>¿No sabes cuál te sirve? Conversémoslo.</p><a href="#contact" class="hover-gradient">Pedir un diagnóstico <span aria-hidden="true">→</span></a></div>
     </div>
-    <div>
-      <span style="font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em">ELIGE ESTE PLAN SI…</span>
-      <div style="margin-top:20px;border-top:2px solid #0B0B0C;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))"><div style="display:flex;flex-direction:column;gap:28px;padding:32px 28px;border-left:1px solid #D4D4D8"><p style="margin:0;font-size:19px;line-height:1.5;color:#1C1C1F">Quieres partir simple: que tus clientes reciban respuesta y que los casos que lo necesitan lleguen a una persona.</p><a href="#plans" style="margin-top:auto;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em;color:#C2491F">ESENCIAL →</a></div><div style="display:flex;flex-direction:column;gap:28px;padding:32px 28px;border-left:1px solid #D4D4D8"><p style="margin:0;font-size:19px;line-height:1.5;color:#1C1C1F">Necesitas un agente que hable como tu negocio, con tu información y tus respuestas.</p><a href="#plans" style="margin-top:auto;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em;color:#C2491F">RESPONDE →</a></div><div style="display:flex;flex-direction:column;gap:28px;padding:32px 28px;border-left:1px solid #D4D4D8"><p style="margin:0;font-size:19px;line-height:1.5;color:#1C1C1F">Quieres que el agente además agende, consulte pedidos o deje todo registrado en tu CRM.</p><a href="#plans" style="margin-top:auto;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em;color:#C2491F">RESUELVE →</a></div><div style="display:flex;flex-direction:column;gap:28px;padding:32px 28px;border-left:1px solid #D4D4D8"><p style="margin:0;font-size:19px;line-height:1.5;color:#1C1C1F">Tu operación necesita varios agentes, más canales y automatizaciones entre tus sistemas.</p><a href="#custom" style="margin-top:auto;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em;color:#C2491F">A MEDIDA →</a></div></div>
+    <div class="choose-grid">
+      <a class="choose-card" href="#plan-essential">
+        <span class="choose-bubble">“Quiero que nadie se quede sin respuesta.”</span>
+        <p>Quieres partir simple: que nadie se quede sin respuesta y que los casos importantes lleguen a una persona.</p>
+        <span class="choose-card-bottom"><span class="choose-plan-label">TU PLAN</span><span class="choose-plan-name"><span>Esencial</span><span class="choose-plan-arrow" aria-hidden="true">→</span></span></span>
+      </a>
+      <a class="choose-card" href="#plan-respond">
+        <span class="choose-bubble">“Quiero que hable como mi negocio.”</span>
+        <p>Necesitas un agente que hable como tu negocio, con tu información.</p>
+        <span class="choose-card-bottom"><span class="choose-plan-label">TU PLAN</span><span class="choose-plan-name"><span>Responde</span><span class="choose-plan-arrow" aria-hidden="true">→</span></span></span>
+      </a>
+      <a class="choose-card choose-card--featured" href="#plan-resolve">
+        <span class="choose-bubble">“Quiero que además agende y lo registre todo.”</span>
+        <p>Quieres que además agende, consulte pedidos o deje todo en tu CRM.</p>
+        <span class="choose-card-bottom"><span class="choose-plan-label">TU PLAN</span><span class="choose-plan-name"><span class="choose-gradient">Resuelve</span><span class="choose-plan-arrow" aria-hidden="true">→</span></span></span>
+      </a>
+      <a class="choose-card" href="#custom">
+        <span class="choose-bubble">“Necesito varios agentes trabajando juntos.”</span>
+        <p>Tu operación necesita varios agentes y automatizaciones entre tus sistemas.</p>
+        <span class="choose-card-bottom"><span class="choose-plan-label">TU PLAN</span><span class="choose-plan-name"><span>A medida</span><span class="choose-plan-arrow" aria-hidden="true">→</span></span></span>
+      </a>
     </div>
   </section>
 
