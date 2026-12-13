@@ -69,7 +69,7 @@ button.arrow{transition:background .2s ease,border-color .2s ease}button.arrow:h
 :root{--home-gutter:clamp(24px,6vw,112px);--home-max:1440px}
 body{overflow-x:clip}
 .navwrap{padding-inline:var(--home-gutter)!important;max-width:var(--home-max)!important;z-index:1000!important}
-.pnav.site-nav{padding:8px 8px 8px 20px!important;position:relative!important;top:auto!important;color:#F4F4F5!important;border:1px solid rgba(255,255,255,.15)!important}
+.pnav.site-nav{min-height:64px;padding:12px 12px 12px 24px!important;position:relative!important;top:auto!important;color:#F4F4F5!important;border:1px solid rgba(255,255,255,.15)!important}
 .pnav.site-nav::before,.pnav.site-nav.is-glass::before{background:linear-gradient(140deg,rgba(40,40,45,.88),rgba(18,18,22,.76))!important;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%)}
 .pnav.site-nav .nav-links{color:#c2c2c9!important;gap:clamp(12px,2vw,28px)!important}
 .pnav.site-nav .nav-links>a:hover,.pnav.site-nav .solution-nav-overview:hover{color:#fff!important}
@@ -78,7 +78,7 @@ body{overflow-x:clip}
 .pnav.site-nav .nav-links .solution-nav-panel a,.pnav.site-nav.is-glass .nav-links .solution-nav-panel a{color:#F4F4F5!important}
 .pnav.site-nav .nav-links .solution-nav-panel a:hover,.pnav.site-nav .nav-links .solution-nav-panel a:focus-visible{background:#2A2A2E!important}
 .pnav .solution-nav-copy strong{color:#F4F4F5}.pnav .solution-nav-copy>span{color:#A9A9B2}.pnav .solution-nav-number{color:#F59A73}
-header{min-height:0!important;padding:clamp(116px,10vw,152px) 0 112px!important;margin-top:-76px!important}
+header{min-height:100vh!important;min-height:100svh!important;padding:clamp(136px,11vw,176px) 0 128px!important;margin-top:-88px!important}
 header>div[style*="display:grid"]{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:clamp(28px,4vw,56px)!important}
 header h1{font-size:clamp(48px,6.25vw,90px)!important}
 header p{font-size:clamp(17px,1.5vw,20px)!important}
@@ -133,12 +133,12 @@ footer a[href^="mailto:"]{font-size:clamp(23px,3vw,40px)!important;overflow-wrap
 @media(max-width:999px){header>div[style*="display:grid"]{grid-template-columns:minmax(0,1fr)!important}header div[style*="max-width:560px"]{justify-self:center!important}section[aria-labelledby="como-t"]>div:last-child{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))!important}#rail .pcard{width:min(400px,82vw)!important}}
 @media(max-width:700px){
 :root{--home-gutter:24px}
-.pnav.site-nav{padding:8px 10px!important;gap:8px!important}
+.pnav.site-nav{min-height:60px;padding:10px 10px!important;gap:8px!important}
 .pnav.site-nav .nav-links{gap:0!important;border-color:#38383e!important}
 .pnav.site-nav.menu-open .nav-links{display:flex!important}
 .pnav.site-nav .nav-demo>a{padding:9px 11px!important;font-size:13px!important}
 .pnav.site-nav>a:first-child{font-size:19px!important}
-header{padding-top:110px!important;padding-bottom:96px!important}
+header{min-height:0!important;margin-top:-82px!important;padding-top:126px!important;padding-bottom:104px!important}
 header h1{font-size:clamp(40px,10vw,64px)!important}
 header .hm.h6{white-space:normal}
 header .hm.h5>div:last-child{flex-wrap:wrap}
