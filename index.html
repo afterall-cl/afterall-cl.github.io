@@ -102,7 +102,7 @@ section[aria-labelledby="como-t"],section[aria-labelledby="prod-t"]{padding-bloc
 section[aria-labelledby="como-t"]{padding-inline:var(--home-gutter)!important;max-width:var(--home-max);width:100%;margin-inline:auto}
 section[aria-labelledby="chat-t"],section[aria-labelledby="ind-t"]{padding-block:clamp(48px,6vw,88px)!important;gap:40px!important}
 section h2{font-size:clamp(34px,4.3vw,60px)!important}
-section[aria-labelledby="data-t"] h2,#contact h2{font-size:clamp(30px,3.4vw,48px)!important}
+section[aria-labelledby="data-t"] h2{font-size:clamp(30px,3.4vw,48px)!important}
 section[aria-labelledby="como-t"]>div:last-child{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}
 section[aria-labelledby="como-t"] article{min-width:0;padding:12px!important;gap:16px!important;border-radius:22px!important}
 section[aria-labelledby="como-t"] article>div:first-child{min-height:340px!important;padding:16px!important;border-radius:16px!important}
@@ -128,7 +128,7 @@ section[aria-labelledby="data-t"] div[style*="height:150px"]{height:180px!import
 #rail .pcard span[style*="padding:8px 14px"]{padding:8px!important}
 section[aria-labelledby="ind-t"] .icard{min-height:365px!important;gap:30px!important;padding:24px!important}
 section[aria-labelledby="ind-t"] .icard span[style*="font-size:clamp(36px"]{font-size:clamp(30px,3vw,42px)!important}
-#contact{padding-block:clamp(64px,8vw,112px)!important}
+
 footer{max-width:var(--home-max);width:100%;margin-inline:auto;padding:clamp(64px,8vw,112px) var(--home-gutter) 40px!important;gap:clamp(40px,5vw,72px)!important}
 footer>div:first-child{grid-template-columns:1fr 1fr 2fr!important;gap:24px!important}
 footer>div:first-child>div:last-child{grid-column:auto!important}
@@ -180,6 +180,14 @@ footer{padding-block:56px 28px!important;gap:48px!important}
 .site-nav.site-nav>div:last-child>a.demo-booking:is(:hover,:focus-visible){background:linear-gradient(110deg,#F07A4A,#D9577E 55%,#8E63E0)!important;color:#fff!important;box-shadow:0 6px 22px rgba(217,87,126,.35)!important;transform:translateY(-1px)}
 @media(min-width:701px) and (max-width:1020px){.site-nav.site-nav .nav-links{gap:clamp(8px,1.2vw,16px)!important;font-size:13px!important}.site-nav.site-nav{gap:10px!important}.site-nav.site-nav>div:last-child>a{padding-inline:10px!important;font-size:13px!important}.site-nav.site-nav>a:first-child{font-size:19px!important;gap:5px!important}}
 @media(prefers-reduced-motion:reduce){.site-nav.site-nav>div:last-child>a.demo-booking:is(:hover,:focus-visible){transform:none}}
+</style>
+<style id="shared-home-contact">
+#contact{max-width:100%!important;border-radius:0!important;background:#0A0A0B!important}
+#contact>div:first-child{border-bottom:1px solid #1F1F22}
+#contact>div:first-child>div:first-child{background:radial-gradient(ellipse 55% 95% at 10% 110%,rgba(232,103,60,.40),transparent 75%),radial-gradient(ellipse 65% 100% at 52% 110%,rgba(123,79,208,.53),transparent 75%),radial-gradient(ellipse 55% 85% at 100% 110%,rgba(47,143,176,.35),transparent 75%)!important;mask-image:linear-gradient(#000 88%,transparent 100%);-webkit-mask-image:linear-gradient(#000 88%,transparent 100%)}
+#contact>div:first-child>a{background:linear-gradient(110deg,#F07A4A,#D9577E 55%,#8E63E0)!important;color:#fff!important;border-radius:999px!important}
+#contact{border-top:1px solid #1F1F22}
+@media(max-width:700px){#contact>div:first-child{padding:72px var(--home-gutter)!important}}
 </style>
 </head>
 <body>
@@ -361,10 +369,11 @@ footer{padding-block:56px 28px!important;gap:48px!important}
       <div style="position:relative;display:flex;flex-direction:column;gap:10px"><span style="font-size:clamp(36px,3.4vw,48px);font-weight:600;letter-spacing:-0.045em;line-height:1">B2C</span><span style="font-size:17px;color:#A9A9B2">Marcas y tiendas que venden a personas.</span><div style="display:flex;flex-direction:column;margin-top:18px;border-bottom:1px solid rgba(255,255,255,0.08)"><span style="display:flex;align-items:center;gap:12px;font-size:16px;color:#E4E4E8;padding:12px 0;border-top:1px solid rgba(255,255,255,0.08)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="#4ADE80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Pedidos y despachos</span><span style="display:flex;align-items:center;gap:12px;font-size:16px;color:#E4E4E8;padding:12px 0;border-top:1px solid rgba(255,255,255,0.08)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="#4ADE80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Ventas por chat</span><span style="display:flex;align-items:center;gap:12px;font-size:16px;color:#E4E4E8;padding:12px 0;border-top:1px solid rgba(255,255,255,0.08)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="#4ADE80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Postventa y cambios</span></div></div>
     </a></div>
   </section>
-  <section id="contact" style="position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(96px,11vw,160px) 24px;text-align:center;border-top:1px solid #1F1F22;border-bottom:1px solid #1F1F22">
-    <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:40px">
-      <h2 style="margin:0;max-width:980px;font-size:clamp(32px,3.6vw,54px);font-weight:400;letter-spacing:-0.03em;line-height:1.15;color:#F4F4F5">Detrás de cada buen sistema,<br>hay una buena conversación.</h2>
-      <a href="https://calendly.com/felipe-lowsignal/30min" class="cta demo-booking" style="display:inline-flex;align-items:center;background:linear-gradient(110deg,#F07A4A,#D9577E 55%,#8E63E0);color:#FFFFFF;border-radius:999px;padding:18px 36px;font-size:18px;font-weight:500" target="_blank" rel="noopener">Conversemos</a>
+  <section id="contact" style="position:relative;overflow:hidden;border-radius:24px;background:#0B0B0C;color:#F4F4F5;display:flex;flex-direction:column">
+    <div style="position:relative;padding:clamp(80px,10vw,150px) 24px;display:flex;flex-direction:column;align-items:center;gap:36px;text-align:center">
+      <div style="position:absolute;inset:0;background:radial-gradient(ellipse 45% 80% at 20% 110%,rgba(232,103,60,0.65),transparent 70%),radial-gradient(ellipse 45% 90% at 55% 110%,rgba(123,79,208,0.75),transparent 70%),radial-gradient(ellipse 40% 80% at 92% 110%,rgba(47,143,176,0.6),transparent 70%)"></div>
+      <h2 style="position:relative;font-size:clamp(40px,5.5vw,80px);font-weight:500;letter-spacing:-0.045em;line-height:1;margin:0">The future<br>feels human.</h2>
+      <a href="https://calendly.com/felipe-lowsignal/30min" style="position:relative;background:#F4F4F5;color:#0B0B0C;border-radius:10px;padding:16px 26px;font-size:17px;font-weight:600;transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease" class="hover-gradient demo-booking" target="_blank" rel="noopener">Conversemos</a>
     </div>
   </section>
   <footer id="footer" style="background:#0A0A0B;padding:clamp(56px,7vw,96px) clamp(20px,6vw,96px) 40px;display:flex;flex-direction:column;gap:clamp(56px,8vw,120px)">
