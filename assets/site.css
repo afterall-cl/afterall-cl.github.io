@@ -32,6 +32,29 @@ html{scroll-behavior:smooth}body{overflow-x:hidden}img{max-width:100%}section[id
 
 /* Solution navigation and linked cards */
 .solution-card{transition:transform .22s ease,box-shadow .22s ease}.solution-card:hover,.solution-card:focus-visible{color:inherit;transform:translateY(-4px);box-shadow:0 12px 32px rgba(11,11,12,.12)}.solution-card[style*="color:#F4F4F5"]:hover{color:#F4F4F5}.solution-card[style*="color:#FFFFFF"]:hover{color:#fff}
-.solution-nav-group{position:relative;display:flex;align-items:center;gap:4px}.solution-nav-trigger{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:4px;cursor:pointer}.solution-nav-trigger svg{transition:transform .2s ease}.solution-nav-group.is-open .solution-nav-trigger svg{transform:rotate(180deg)}
-.solution-nav-menu{display:none;position:absolute;top:100%;left:-14px;padding-top:16px;width:320px;z-index:25}.solution-nav-group.is-open .solution-nav-menu,.solution-nav-group:hover .solution-nav-menu,.solution-nav-group:focus-within .solution-nav-menu{display:block}.solution-nav-panel{padding:8px;border:1px solid #E4E4E8;border-radius:16px;background:#fff;box-shadow:0 20px 50px rgba(11,11,12,.16);display:flex;flex-direction:column;gap:2px}.site-nav .solution-nav-panel a{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:10px;white-space:normal;color:#0B0B0C!important}.site-nav .solution-nav-panel a:hover,.site-nav .solution-nav-panel a:focus-visible,.site-nav .solution-nav-panel a[aria-current="page"]{background:#F4F4F5;color:#D9572B!important}.solution-nav-panel a strong{font-size:15px;font-weight:600}.solution-nav-panel a span{color:#6B6B73;font-size:13px;line-height:1.4}
-@media(max-width:700px){.solution-nav-group{display:flex;flex-wrap:wrap;width:100%;justify-content:space-between}.solution-nav-trigger{width:36px;height:36px}.solution-nav-menu{position:static;width:100%;padding:0 0 6px}.solution-nav-group:not(.is-open) .solution-nav-menu{display:none}.solution-nav-group.is-open .solution-nav-menu{display:block}.solution-nav-panel{box-shadow:none;border:0;padding:4px 8px;background:#fff}.site-nav .solution-nav-panel a{padding:10px 12px}}
+/* Original numbered Solutions dropdown, shared on every page. */
+.site-nav .nav-links{align-items:center}
+.solution-nav-group{position:relative;display:flex;align-items:center;gap:2px}
+.solution-nav-overview{display:inline-flex;align-items:center}
+.solution-nav-trigger{display:inline-flex;align-items:center;justify-content:center;width:24px;height:30px;border:0;background:transparent;color:inherit;padding:4px;cursor:pointer}
+.solution-nav-trigger svg{transition:transform .2s ease}
+.solution-nav-group.is-open .solution-nav-trigger svg{transform:rotate(180deg)}
+.solution-nav-menu{position:absolute;left:-20px;top:100%;padding-top:16px;width:340px;max-width:calc(100vw - 40px);z-index:25;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(4px);transition:opacity .2s ease,transform .2s ease,visibility .2s}
+.solution-nav-group.is-open .solution-nav-menu{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+.solution-nav-panel{background:#fff;border:1px solid #E4E4E8;border-radius:16px;padding:8px;box-shadow:0 24px 60px rgba(11,11,12,.12);display:flex;flex-direction:column}
+.site-nav .nav-links .solution-nav-panel a,.site-nav.is-glass .nav-links .solution-nav-panel a{display:flex;gap:14px;align-items:flex-start;padding:12px 14px;border-radius:10px;white-space:normal;color:#0B0B0C!important}
+.site-nav .nav-links .solution-nav-panel a:hover,.site-nav .nav-links .solution-nav-panel a:focus-visible,.site-nav .nav-links .solution-nav-panel a[aria-current="page"]{background:#F4F4F5}
+.solution-nav-number{flex:none;font-family:'Geist Mono',monospace;font-size:12px;color:#C2491F;margin-top:3px}
+.solution-nav-copy{display:flex;flex-direction:column;gap:2px;min-width:0}
+.solution-nav-copy strong{font-size:16px;font-weight:600;color:#0B0B0C}
+.solution-nav-copy>span{font-size:14px;line-height:1.4;color:#6B6B73}
+@media(max-width:700px){
+ .site-nav .nav-links{align-items:stretch}
+ .solution-nav-group{flex-wrap:wrap;width:100%;justify-content:space-between}
+ .solution-nav-overview{flex:1}
+ .solution-nav-trigger{width:40px;height:40px}
+ .solution-nav-menu{display:none;position:static;width:100%;max-width:none;padding:0 0 6px;transform:none;transition:none}
+ .solution-nav-group.is-open .solution-nav-menu{display:block}
+ .solution-nav-panel{box-shadow:none}
+ .site-nav .nav-links .solution-nav-panel a{padding:10px 12px}
+}
