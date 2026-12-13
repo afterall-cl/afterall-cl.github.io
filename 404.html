@@ -1,49 +1,176 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Página no encontrada · afterall</title>
-<meta name="robots" content="noindex">
+<meta name="description" content="Esta página no existe.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Geist+Mono:wght@400&amp;display=swap" rel="stylesheet">
-<style>html,body{margin:0;background:#F4F4F5;font-family:'Figtree',sans-serif;}a{color:inherit;text-decoration:none;}a:hover{color:#D9572B;}*{box-sizing:border-box;}</style>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#0A0A0B;font-family:'Figtree',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}*{box-sizing:border-box}html{scroll-behavior:smooth}
+.pnav .links a:hover{color:#F4F4F5}.dd-menu{display:none}.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:block;animation:ddin .2s ease}@keyframes ddin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}a.dd-item:hover{background:rgba(255,255,255,0.06)}footer a:hover{color:#F07A4A}
+a.b1{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}a.b1:hover{transform:translateY(-2px);box-shadow:0 10px 40px rgba(240,122,74,0.35);background:#FFFFFF}
+a.cta{transition:transform .25s ease,box-shadow .25s ease}a.cta:hover{transform:translateY(-2px);box-shadow:0 14px 50px rgba(217,87,126,0.45)}a.b2{transition:background .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease,transform .25s ease}a.b2:hover,a.b2:focus-visible{background:linear-gradient(110deg,#F07A4A,#D9577E 55%,#8E63E0)!important;color:#FFFFFF!important;border-color:transparent!important;box-shadow:0 8px 28px rgba(217,87,126,.32);transform:translateY(-2px)}a.b2:active{transform:translateY(0)}@media(prefers-reduced-motion:reduce){a.b2:hover,a.b2:focus-visible{transform:none}}
+a.pcard{transition:transform .35s ease}a.pcard:hover{transform:translateY(-6px)}
+a.irow{transition:color .2s ease,padding .25s ease}a.irow:hover{padding-left:12px}a.irow:hover span:nth-child(2){background:linear-gradient(90deg,#F07A4A,#D9577E 55%,#8E63E0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rail{scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:18px -14px}}
+.streak.s0{animation:drift 12s ease-in-out infinite}.streak.s1{animation:drift 15s ease-in-out -4s infinite}.streak.s2{animation:drift 18s ease-in-out -8s infinite}
+@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}.think{animation:blink 1.6s ease-in-out infinite}
+@media (max-width:700px){.pnav{padding-left:16px!important}.pnav .links{display:none!important}}
+/* chat loop */
+@keyframes c1{0%,3%{opacity:0;transform:translateY(10px)}6%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+.cm.c1{opacity:0;animation:c1 16s ease infinite}
+@keyframes c2{0%,20%{opacity:0;transform:translateY(10px)}23%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+.cm.c2{opacity:0;animation:c2 16s ease infinite}
+@keyframes c3{0%,36%{opacity:0;transform:translateY(10px)}39%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+.cm.c3{opacity:0;animation:c3 16s ease infinite}
+@keyframes c4{0%,56%{opacity:0;transform:translateY(10px)}59%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+.cm.c4{opacity:0;animation:c4 16s ease infinite}
+@keyframes c5{0%,66%{opacity:0;transform:translateY(10px)}69%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+.cm.c5{opacity:0;animation:c5 16s ease infinite}
+.typing span{width:7px;height:7px;border-radius:50%;background:#8E8E96;animation:tdot 1.2s ease-in-out infinite}.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes tdot{0%,60%,100%{transform:none;opacity:.4}30%{transform:translateY(-4px);opacity:1}}
+@keyframes feed{from{transform:translateY(0)}to{transform:translateY(-50%)}}.feedtrack{animation:feed 24s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}.mq{animation:mq 30s linear infinite}
+@keyframes live{0%,100%{box-shadow:0 0 0 0 rgba(74,222,128,.6)}50%{box-shadow:0 0 0 6px rgba(74,222,128,0)}}.live{animation:live 2s ease-in-out infinite}
+@keyframes flo{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}.flo{animation:flo 6s ease-in-out infinite}
+@keyframes pop{0%,15%{opacity:0;transform:translateY(8px) scale(.97)}22%,88%{opacity:1;transform:none}96%,100%{opacity:0}}.pop{animation:pop 8s ease infinite}
+article:nth-of-type(2) .pop,article:nth-of-type(2) .flo{animation-delay:-2.5s}article:nth-of-type(3) .pop,article:nth-of-type(3) .flo{animation-delay:-5s}
+@keyframes fill{0%,10%{transform:scaleX(0)}40%,100%{transform:scaleX(1)}}.fill{transform-origin:left;animation:fill 6s ease infinite}
+@keyframes draw{0%{stroke-dashoffset:1}55%,100%{stroke-dashoffset:0}}.draw{stroke-dasharray:1;animation:draw 7s ease-in-out infinite}
+@keyframes ping{0%{r:6;opacity:.9}100%{r:26;opacity:0}}.ping{animation:ping 1.8s ease-out infinite}
+@media (max-width:900px){header .feed{height:300px!important}}
+@keyframes typ{0%,7%{opacity:0}9%,18%{opacity:1}20%,40%{opacity:0}42%,54%{opacity:1}56%,100%{opacity:0}}.typ{opacity:0;animation:typ 16s ease infinite}
+@keyframes h1{0%,4%{opacity:0;max-height:0;transform:translateY(8px)}7%,92%{opacity:1;max-height:260px;transform:none}96%,100%{opacity:0;max-height:260px}}.hm.h1{opacity:0;animation:h1 18s ease infinite}
+@keyframes h2{0%,14%{opacity:0;max-height:0;transform:translateY(8px)}17%,92%{opacity:1;max-height:260px;transform:none}96%,100%{opacity:0;max-height:260px}}.hm.h2{opacity:0;animation:h2 18s ease infinite}
+@keyframes h3{0%,28%{opacity:0;max-height:0;transform:translateY(8px)}31%,92%{opacity:1;max-height:260px;transform:none}96%,100%{opacity:0;max-height:260px}}.hm.h3{opacity:0;animation:h3 18s ease infinite}
+@keyframes h4{0%,40%{opacity:0;max-height:0;transform:translateY(8px)}43%,92%{opacity:1;max-height:260px;transform:none}96%,100%{opacity:0;max-height:260px}}.hm.h4{opacity:0;animation:h4 18s ease infinite}
+@keyframes h5{0%,48%{opacity:0;max-height:0;transform:translateY(8px)}51%,92%{opacity:1;max-height:260px;transform:none}96%,100%{opacity:0;max-height:260px}}.hm.h5{opacity:0;animation:h5 18s ease infinite}
+@keyframes h6{0%,60%{opacity:0;max-height:0;transform:translateY(8px)}63%,92%{opacity:1;max-height:260px;transform:none}96%,100%{opacity:0;max-height:260px}}.hm.h6{opacity:0;animation:h6 18s ease infinite}
+@keyframes htyp{0%,7%{opacity:0}8%,13%{opacity:1}14%,31%{opacity:0}32%,39%{opacity:1}40%,100%{opacity:0}}.htyp{opacity:0;animation:htyp 18s ease infinite}
+@keyframes hglow{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(2%,-2%,0) scale(1.04)}}.hglow{animation:hglow 14s ease-in-out infinite}
+.icard{transition:transform .35s ease,border-color .35s ease}.icard:hover{transform:translateY(-6px);border-color:#3A3A40}.icard .iglow{transition:opacity .4s ease}.icard:hover .iglow{opacity:1}.iglow+div,.iglow~div{z-index:1}.icard .iarr{transition:background .3s ease,color .3s ease}.icard:hover .iarr{background:#F4F4F5;color:#0B0B0C}
+@keyframes insx{0%{opacity:0;transform:translateY(10px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}.ins{opacity:0;animation:insx 12s ease infinite}.ins1{animation-delay:4s}.ins2{animation-delay:8s}
+@keyframes segx{0%{transform:scaleX(0)}33.3%{transform:scaleX(1)}33.4%,100%{transform:scaleX(0)}}.seg{transform-origin:left;transform:scaleX(0);animation:segx 12s linear infinite}.seg1{animation-delay:4s}.seg2{animation-delay:8s}
+button.arrow{transition:background .2s ease,border-color .2s ease}button.arrow:hover{background:#2A2A2E;border-color:#3A3A40}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.cm,.pop,.hm{opacity:1!important;max-height:none!important}.typ,.htyp{display:none}.ins1,.ins2{display:none}.ins0{opacity:1!important}}
+.hglow{-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 72%,transparent 100%)}
+.pp{font-size:18px;line-height:1.75;color:#A9A9B2}.pp p{margin:0 0 22px}.pp .lead{font-size:22px;line-height:1.6;color:#F4F4F5;margin-bottom:32px}.pp h2{scroll-margin-top:110px;display:flex;gap:16px;align-items:baseline;margin:64px 0 20px;padding-top:28px;border-top:1px solid #232326;font-size:clamp(24px,2.2vw,32px);font-weight:600;letter-spacing:-0.03em;line-height:1.2;color:#F4F4F5}.pp h2 span{font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:0;color:#F07A4A;font-weight:400}.pp a{color:#F59A73}
+.toc a:hover{color:#F4F4F5}details summary::-webkit-details-marker{display:none}details[open]>summary .pl{transform:rotate(45deg)}.pl{transition:transform .25s ease;display:inline-block}
+details.faq summary:hover{color:#F59A73}a.pill:hover{background:#2A2A2E}a.pbtn{transition:transform .25s ease,opacity .25s ease}a.pbtn:hover{transform:translateY(-2px);opacity:.92}
+article.plan{transition:transform .35s ease,border-color .35s ease}article.plan:hover{transform:translateY(-6px);border-color:#3A3A40}
+a.rec,a.solref,a.ocard{transition:transform .3s ease,border-color .3s ease}a.rec:hover,a.ocard:hover{transform:translateY(-6px)}a.solref:hover{border-color:rgba(240,122,74,0.5)}a.rec:hover .iarr,a.ocard:hover .iarr{background:#F4F4F5;color:#0B0B0C}
+@media (max-width:760px){.toc{position:static!important}.pp{grid-column:auto!important}}
+@media (max-width:700px){[style*="grid-column:span 2"]{grid-column:auto!important}}</style>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<meta name="theme-color" content="#0A0A0B">
+<meta name="robots" content="noindex">
 <link rel="stylesheet" href="/assets/site.css?v=editorial-gutters-1">
-</head>
+<style>
+:root{--home-gutter:clamp(24px,6vw,112px);--home-max:1440px}
+html,body{background:#0A0A0B;color:#F4F4F5}
+.navwrap{padding-inline:calc(var(--home-gutter) - clamp(8px,1.65vw,24px))!important;max-width:var(--home-max)!important;z-index:1000!important}
+@media(max-width:700px){.navwrap{padding-inline:calc(var(--home-gutter) - 8px)!important}}
+.pnav.site-nav{min-height:64px;padding:12px 12px 12px 24px!important;position:relative!important;top:auto!important;color:#F4F4F5!important;border:1px solid rgba(255,255,255,.15)!important}
+.pnav.site-nav{transition:border-color .3s ease,box-shadow .3s ease}
+.pnav.site-nav::before,.pnav.site-nav.is-glass::before{background:linear-gradient(140deg,rgba(40,40,45,.78),rgba(18,18,22,.65))!important;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);transition:background .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
+.navwrap.home-scrolled .pnav.site-nav{border-color:rgba(255,255,255,.24)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.26),inset 0 -1px 0 rgba(255,255,255,.08),0 8px 30px rgba(0,0,0,.20)!important}
+.navwrap.home-scrolled .pnav.site-nav::before{background:linear-gradient(140deg,rgba(22,22,27,.49),rgba(12,12,16,.42) 60%,rgba(27,24,35,.46))!important;backdrop-filter:blur(20px) saturate(190%);-webkit-backdrop-filter:blur(20px) saturate(190%)}
+.navwrap.home-scrolled .pnav.site-nav .nav-links{color:#ededf0!important}
+.navwrap .pnav.site-nav.menu-open::before{background:rgba(16,16,20,.94)!important}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.navwrap.home-scrolled .pnav.site-nav::before{background:rgba(20,20,24,.94)!important}}
+.pnav.site-nav .nav-links{color:#c2c2c9!important;gap:clamp(12px,2vw,28px)!important}
+.pnav.site-nav .nav-links>a:hover,.pnav.site-nav .solution-nav-overview:hover{color:#fff!important}
+.pnav .nav-toggle{color:#F4F4F5;border-color:#44444a}
+.pnav .solution-nav-panel{background:#19191c;border-color:#38383e;box-shadow:0 20px 48px #0008}
+.pnav.site-nav .nav-links .solution-nav-panel a,.pnav.site-nav.is-glass .nav-links .solution-nav-panel a{color:#F4F4F5!important}
+.pnav.site-nav .nav-links .solution-nav-panel a:hover,.pnav.site-nav .nav-links .solution-nav-panel a:focus-visible{background:#2A2A2E!important}
+.pnav .solution-nav-copy strong{color:#F4F4F5}.pnav .solution-nav-copy>span{color:#A9A9B2}.pnav .solution-nav-number{color:#F59A73}
+
+
+.utility-dark>header{margin-top:-88px!important}
+.utility-dark>header .hglow{background:radial-gradient(ellipse 65% 85% at 5% 105%,rgba(232,103,60,.65),transparent 75%),radial-gradient(ellipse 65% 90% at 48% 108%,rgba(123,79,208,.75),transparent 76%),radial-gradient(ellipse 55% 80% at 100% 100%,rgba(47,143,176,.53),transparent 75%)!important;mask-image:linear-gradient(#000 86%,transparent 100%);-webkit-mask-image:linear-gradient(#000 86%,transparent 100%)}
+.legal-dark>header{padding:clamp(150px,13vw,190px) 0 clamp(56px,7vw,96px)!important}
+.legal-dark>header h1{font-size:clamp(44px,5.5vw,80px)!important;text-wrap:balance}
+.legal-dark>header>div:last-child,.legal-dark>main>div{max-width:var(--home-max)!important;padding-inline:var(--home-gutter)!important}
+.legal-dark>main{padding-block:clamp(48px,6vw,88px)!important}
+.legal-dark>main>div{grid-template-columns:minmax(200px,270px) minmax(0,820px)!important;gap:clamp(32px,6vw,80px)!important}
+.legal-dark .pp{grid-column:auto!important;min-width:0;overflow-wrap:anywhere;line-height:1.75}
+.legal-dark .pp h2{scroll-margin-top:112px}
+.legal-dark .toc{max-height:calc(100svh - 136px);overflow:auto;padding-right:12px;scrollbar-width:thin;scrollbar-color:#3A3A40 transparent}
+.legal-dark .toc a{color:#A9A9B2!important}
+.legal-dark .toc a:hover,.legal-dark .toc a:focus-visible{color:#F4F4F5!important}
+.legal-dark .toc a>span{color:#8E8E96!important;flex:none}
+.error-dark>header{min-height:100vh!important;min-height:100svh!important;padding:clamp(132px,12vw,172px) var(--home-gutter) 96px!important}
+.error-dark>header>div:last-child{width:100%;max-width:900px}
+.error-dark>header>div:last-child>span:nth-child(2){font-size:clamp(120px,21vw,280px)!important}
+.error-dark>header h1{font-size:clamp(30px,3.5vw,48px)!important}
+.utility-dark #contact{max-width:100%!important;border-radius:0!important;background:#0A0A0B!important}
+.utility-dark #contact>div:first-child{border-bottom:1px solid #1F1F22}
+.utility-dark #contact>div:first-child>div:first-child{background:radial-gradient(ellipse 55% 95% at 10% 110%,rgba(232,103,60,.40),transparent 75%),radial-gradient(ellipse 65% 100% at 52% 110%,rgba(123,79,208,.53),transparent 75%),radial-gradient(ellipse 55% 85% at 100% 110%,rgba(47,143,176,.35),transparent 75%)!important;mask-image:linear-gradient(#000 88%,transparent 100%);-webkit-mask-image:linear-gradient(#000 88%,transparent 100%)}
+.utility-dark #contact>div:first-child>a{background:linear-gradient(110deg,#F07A4A,#D9577E 55%,#8E63E0)!important;color:#fff!important;border-radius:999px!important}
+.utility-dark .footer-brand-content{background:#0A0A0B!important;max-width:var(--home-max);width:100%;margin-inline:auto;padding:clamp(64px,8vw,112px) var(--home-gutter) 40px!important;gap:clamp(40px,5vw,72px)!important}
+.utility-dark .footer-brand-content>div:first-child{grid-template-columns:1fr 1fr 2fr!important;gap:24px!important}
+.utility-dark .footer-brand-content>div:first-child>div:last-child{grid-column:auto!important}
+.utility-dark .footer-brand-content>div:nth-child(2){container-type:inline-size;gap:2.5%!important;align-items:center!important;width:100%}
+.utility-dark .footer-brand-content .footer-logo{width:11.7%!important;height:auto!important;aspect-ratio:2/3;flex:none}
+.utility-dark .footer-brand-content .brand-footer{font-size:clamp(46px,20vw,340px)!important;font-size:26cqw!important;white-space:nowrap;flex:none;line-height:.98!important;margin-top:0!important;padding:0 .025em .04em 0!important}
+.utility-dark .footer-brand-content a:hover{color:#F07A4A}
+
+.utility-dark .footer-brand-content a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(max-width:900px){.legal-dark>main>div{grid-template-columns:minmax(0,1fr)!important;gap:40px!important}.legal-dark .toc{position:static!important;max-height:none;overflow:visible}.legal-dark .pp{max-width:820px;width:100%}}
+@media(max-width:700px){
+:root{--home-gutter:24px}
+.pnav.site-nav{min-height:60px;padding:10px!important;gap:8px!important}
+.pnav.site-nav .nav-links{gap:0!important;border-color:#38383e!important}
+.pnav.site-nav.menu-open .nav-links{display:flex!important}
+.pnav.site-nav .nav-demo>a{padding:9px 11px!important;font-size:13px!important}
+.pnav.site-nav>a:first-child{font-size:19px!important}
+.legal-dark>header{padding:132px 0 56px!important}
+.legal-dark>header h1{font-size:clamp(38px,9vw,60px)!important}
+.legal-dark .pp{font-size:16px}
+.legal-dark .pp .lead{font-size:19px}
+.legal-dark .pp h2{margin-top:44px}
+.error-dark>header{padding:132px var(--home-gutter) 72px!important}
+.utility-dark #contact>div:first-child{padding:72px var(--home-gutter)!important}
+.utility-dark .footer-brand-content{padding-block:56px 28px!important;gap:48px!important}
+.utility-dark .footer-brand-content>div:first-child{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.utility-dark .footer-brand-content>div:first-child>div:last-child{grid-column:1/-1!important}
+}
+@media(max-width:360px){:root{--home-gutter:18px}.pnav.site-nav>a:first-child{font-size:17px!important}.pnav.site-nav .nav-demo>a{padding:8px!important}}
+</style></head>
 <body>
-<div class="site-shell" style="background:#F4F4F5;color:#0B0B0C;padding:12px;display:flex;flex-direction:column;gap:12px">
-
-  <div class="site-nav" role="navigation" aria-label="Navegación principal" style="position:sticky;top:12px;z-index:10;background:rgba(244,244,245,0.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:14px;padding:14px clamp(16px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:0 1px 0 rgba(11,11,12,0.04)">
-    <a href="/" style="display:flex;align-items:center;gap:8px"><svg width="26" height="26" viewBox="0 0 48 48"><rect x="12" y="6" width="9" height="36" rx="4.5" fill="#0B0B0C"></rect><rect x="27" y="14" width="9" height="28" rx="4.5" fill="#D9572B"></rect></svg><span style="font-size:24px;font-weight:600;letter-spacing:-0.05em">afterall</span></a>
-    <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="nav-links" id="main-nav" style="display:flex;gap:32px;font-size:15px;flex-wrap:wrap"><div class="solution-nav-group"><a class="solution-nav-overview" href="/solutions">Solutions</a><button type="button" class="solution-nav-trigger" aria-label="Ver soluciones" aria-expanded="false" aria-controls="solution-nav-menu"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="solution-nav-menu" id="solution-nav-menu"><div class="solution-nav-panel"><a href="/solutions/ai-agents" class="solution-nav-item"><span class="solution-nav-number">01</span><span class="solution-nav-copy"><strong>AI Agents</strong><span>Atención, ventas y soporte 24/7 en todos tus canales.</span></span></a><a href="/solutions/automation" class="solution-nav-item"><span class="solution-nav-number">02</span><span class="solution-nav-copy"><strong>Automation</strong><span>Facturas, reportes e inventario sin trabajo manual.</span></span></a><a href="/solutions/systems" class="solution-nav-item"><span class="solution-nav-number">03</span><span class="solution-nav-copy"><strong>Systems</strong><span>Software a medida y productos SaaS que escalan.</span></span></a></div></div></div><a href="/industries">Industries</a><a href="/pricing">Pricing</a><a href="/about">About</a></div>
-    <div style="display:flex;gap:10px"><a href="/#contact" style="font-size:15px;font-weight:500;background:#0B0B0C;color:#F4F4F5;border-radius:8px;padding:10px 16px;transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease,border-color .25s ease" class="hover-gradient">Agendar demo</a></div>
+<div class="utility-dark error-dark" style="background:#0A0A0B;color:#F4F4F5;display:flex;flex-direction:column;min-height:100vh">
+  <div class="navwrap" style="position:sticky;top:16px;z-index:40;width:100%;max-width:1440px;margin:16px auto 0;padding:0 clamp(16px,5vw,80px)">
+  <nav aria-label="Principal" class="pnav site-nav" style="position:relative;width:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(180deg,rgba(255,255,255,0.10),rgba(255,255,255,0.03) 55%,rgba(255,255,255,0.05));border:1px solid rgba(255,255,255,0.14);backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,0.22),inset 0 -1px 0 rgba(255,255,255,0.05),inset 0 0 24px rgba(255,255,255,0.04),0 12px 40px rgba(0,0,0,0.35);border-radius:16px;padding:7px 7px 7px 24px">
+    <a href="/" style="display:flex;align-items:center;gap:9px;font-size:21px;font-weight:600;letter-spacing:-0.05em;color:#F4F4F5"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="9" height="36" rx="4.5" fill="#F4F4F5"></rect><rect x="27" y="14" width="9" height="28" rx="4.5" fill="#F07A4A"></rect></svg>afterall</a>
+    <button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="nav-links links" id="main-nav" style="display:flex;gap:32px;font-size:15px;flex-wrap:wrap"><div class="solution-nav-group"><a class="solution-nav-overview" href="/solutions">Solutions</a><button type="button" class="solution-nav-trigger" aria-label="Ver soluciones" aria-expanded="false" aria-controls="solution-nav-menu"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><div class="solution-nav-menu" id="solution-nav-menu"><div class="solution-nav-panel"><a href="/solutions/ai-agents" class="solution-nav-item"><span class="solution-nav-number">01</span><span class="solution-nav-copy"><strong>AI Agents</strong><span>Atención, ventas y soporte 24/7 en todos tus canales.</span></span></a><a href="/solutions/automation" class="solution-nav-item"><span class="solution-nav-number">02</span><span class="solution-nav-copy"><strong>Automation</strong><span>Facturas, reportes e inventario sin trabajo manual.</span></span></a><a href="/solutions/systems" class="solution-nav-item"><span class="solution-nav-number">03</span><span class="solution-nav-copy"><strong>Systems</strong><span>Software a medida y productos SaaS que escalan.</span></span></a></div></div></div><a href="/industries">Industries</a><a href="/pricing">Pricing</a><a href="/about">About</a></div><div class="nav-demo"><a href="/#contact" style="background:#F4F4F5;color:#0B0B0C;border-radius:11px;padding:10px 18px;font-size:15px;font-weight:500;box-shadow:inset 0 -2px 0 rgba(0,0,0,0.08)">Agendar demo</a></div>
+  </nav>
   </div>
-
-  <main style="position:relative;overflow:hidden;border-radius:24px;background:#0B0B0C;color:#F4F4F5;min-height:calc(100vh - 200px);padding:clamp(72px,9vw,140px) 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center">
-    <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 45% 70% at 20% 120%,rgba(232,103,60,0.6),transparent 70%),radial-gradient(ellipse 45% 80% at 55% 125%,rgba(123,79,208,0.7),transparent 70%),radial-gradient(ellipse 40% 70% at 92% 120%,rgba(47,143,176,0.55),transparent 70%)"></div>
-    <div aria-hidden="true" style="position:absolute;left:50%;top:42%;width:min(900px,90vw);height:min(600px,70vw);transform:translate(-50%,-50%);background:radial-gradient(ellipse,rgba(217,87,126,0.25),transparent 65%);filter:blur(20px)"></div>
-    <span style="position:relative;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.12em;color:#B4B4BC">ERROR 404</span>
-    <h1 style="position:relative;margin:0;font-size:clamp(120px,26vw,360px);font-weight:500;letter-spacing:-0.07em;line-height:0.85;padding:0 0.04em 0.08em;background:linear-gradient(90deg,#F07A4A,#D9577E 55%,#8E63E0);-webkit-background-clip:text;background-clip:text;color:transparent">404</h1>
-    <p style="position:relative;margin:0;font-size:clamp(28px,3.4vw,48px);font-weight:500;letter-spacing:-0.035em;line-height:1.1">Esta página no existe.</p>
-    <p style="position:relative;margin:0;max-width:520px;font-size:clamp(17px,1.5vw,20px);line-height:1.5;color:#C9C9D6">Hasta los mejores sistemas se pierden de vez en cuando. Human, after all.</p>
-    <div style="position:relative;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:12px">
-      <a class="hover-gradient" href="/" style="background:#F4F4F5;color:#0B0B0C;border-radius:10px;padding:16px 26px;font-size:17px;font-weight:600;transition:background .25s ease,color .25s ease,transform .25s ease,box-shadow .25s ease">Volver al inicio</a>
-      <a class="hover-light" href="/#contact" style="border:1px solid rgba(255,255,255,0.24);color:#F4F4F5;border-radius:10px;padding:16px 26px;font-size:17px;font-weight:500;transition:background .25s ease,color .25s ease,transform .25s ease,border-color .25s ease">Hablar con nosotros</a>
+  <header style="position:relative;overflow:hidden;min-height:100vh;margin-top:-90px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:160px 24px 120px">
+    <div aria-hidden="true" class="hglow" style="position:absolute;inset:-10% -5% 0;background:radial-gradient(ellipse 40% 55% at 12% 112%,rgba(232,103,60,0.7),transparent 70%),radial-gradient(ellipse 45% 65% at 52% 118%,rgba(123,79,208,0.8),transparent 70%),radial-gradient(ellipse 40% 55% at 95% 110%,rgba(47,143,176,0.55),transparent 70%);filter:blur(10px)"></div>
+    <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:26px">
+      <span style="display:inline-flex;align-items:center;gap:12px;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.12em;color:#A9A9B2"><span style="width:10px;height:10px;border-radius:2px;background:#F07A4A"></span>ERROR 404</span>
+      <span style="font-size:clamp(140px,24vw,340px);font-weight:600;letter-spacing:-0.07em;line-height:0.85;padding-bottom:0.06em;background:linear-gradient(90deg,#F07A4A,#D9577E 55%,#8E63E0);-webkit-background-clip:text;background-clip:text;color:transparent">404</span>
+      <h1 style="margin:0;font-size:clamp(32px,3.6vw,52px);font-weight:600;letter-spacing:-0.04em">Esta página no existe.</h1>
+      <p style="margin:0;max-width:520px;font-size:19px;line-height:1.5;color:#A9A9B2">Hasta los mejores sistemas se pierden de vez en cuando. Human, after all.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:8px"><a href="/" class="b1" style="display:inline-flex;align-items:center;gap:8px;background:#F4F4F5;color:#0B0B0C;border-radius:999px;padding:15px 26px;font-size:17px;font-weight:500">Volver al inicio</a><a href="mailto:ai@lowsignal.cl" class="b2" style="display:inline-flex;align-items:center;gap:8px;background:rgba(240,122,74,0.22);border:1px solid rgba(245,154,115,0.45);color:#FBC3A8;border-radius:999px;padding:14px 26px;font-size:17px;font-weight:500;backdrop-filter:blur(10px)">Hablar con nosotros</a></div>
     </div>
-  </main>
-
-  <footer class="footer-brand-content" style="border-radius:24px;overflow:hidden;background:#0B0B0C;color:#F4F4F5;padding:clamp(56px,7vw,96px) clamp(20px,6vw,96px) 40px;display:flex;flex-direction:column;gap:clamp(56px,8vw,120px)">
+  </header>
+  <footer class="footer-brand-content" style="background:#0B0B0C;color:#F4F4F5;padding:clamp(56px,7vw,96px) clamp(20px,6vw,96px) 40px;display:flex;flex-direction:column;gap:clamp(56px,8vw,120px)">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:48px">
         <div style="display:flex;flex-direction:column;gap:14px;font-size:18px"><span style="font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:0.06em;color:#8E8E96;margin-bottom:8px">COMPANY</span><a href="/about">About</a><a href="/industries">Industries</a><a href="/pricing">Pricing</a><a href="/#contact">Contact</a></div>
-        <div style="display:flex;flex-direction:column;gap:14px;font-size:18px"><span style="font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:0.06em;color:#8E8E96;margin-bottom:8px">SOLUTIONS</span><a href="/solutions">AI Agents</a><a href="/solutions">Automation</a><a href="/solutions">Systems</a></div>
+        <div style="display:flex;flex-direction:column;gap:14px;font-size:18px"><span style="font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:0.06em;color:#8E8E96;margin-bottom:8px">SOLUTIONS</span><a href="/solutions/ai-agents">AI Agents</a><a href="/solutions/automation">Automation</a><a href="/solutions/systems">Systems</a></div>
         <div style="grid-column:span 2;min-width:0;display:flex;flex-direction:column;gap:16px"><a href="mailto:ai@lowsignal.cl" style="font-size:clamp(28px,3.4vw,48px);font-weight:500;letter-spacing:-0.03em;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px">↳ ai@lowsignal.cl</a><span style="font-size:18px;color:#8E8E96">Based in Santiago, Chile.</span><div style="display:flex;gap:14px;font-size:18px"><a href="https://www.linkedin.com/company/afterall-ai/" target="_blank" rel="noopener">LinkedIn</a><span aria-hidden="true">/</span><a href="https://www.instagram.com/afterall.cl/" target="_blank" rel="noopener">Instagram</a></div></div>
       </div>
-      <div style="display:flex;align-items:center;gap:clamp(12px,2vw,32px);min-width:0"><svg class="footer-logo" viewBox="12 0 24 48" style="width:clamp(90px,15vw,250px);height:clamp(90px,15vw,250px);flex:none"><defs><linearGradient id="ftG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F07A4A"></stop><stop offset="0.5" stop-color="#D9577E"></stop><stop offset="1" stop-color="#8E63E0"></stop></linearGradient></defs><rect x="12" y="6" width="9" height="36" rx="4.5" fill="#F4F4F5"></rect><rect x="27" y="14" width="9" height="28" rx="4.5" fill="url(#ftG)"></rect></svg><span class="brand-footer" style="font-size:clamp(90px,17vw,300px);font-weight:600;letter-spacing:-0.065em;line-height:0.9;padding:0 0.05em 0.12em 0;margin-top:-0.12em;background:linear-gradient(90deg,#F07A4A 0%,#D9577E 45%,#8E63E0 80%,#4FA3C7 100%);-webkit-background-clip:text;background-clip:text;color:transparent">afterall</span></div>
+      <div style="display:flex;align-items:center;gap:clamp(12px,2vw,32px);min-width:0"><svg class="footer-logo" viewBox="12 6 24 36" style="width:clamp(90px,15vw,250px);height:clamp(90px,15vw,250px);flex:none"><defs><linearGradient id="ftG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F07A4A"></stop><stop offset="0.5" stop-color="#D9577E"></stop><stop offset="1" stop-color="#8E63E0"></stop></linearGradient></defs><rect x="12" y="6" width="9" height="36" rx="4.5" fill="#F4F4F5"></rect><rect x="27" y="14" width="9" height="28" rx="4.5" fill="url(#ftG)"></rect></svg><span class="brand-footer" style="font-size:clamp(90px,17vw,300px);font-weight:600;letter-spacing:-0.065em;line-height:0.9;padding:0 0.05em 0.12em 0;margin-top:-0.12em;background:linear-gradient(90deg,#F07A4A 0%,#D9577E 45%,#8E63E0 80%,#4FA3C7 100%);-webkit-background-clip:text;background-clip:text;color:transparent">afterall</span></div>
       <div style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:0.06em;color:#8E8E96"><span>© AFTERALL, PART OF LOW, 2026</span><div style="display:flex;gap:32px;margin-left:auto"><a href="/privacy">PRIVACY</a><a href="/terms">TERMS</a></div></div>
     </footer>
 </div>
+
 <script src="/assets/site.js?v=solutions-nav-3" defer></script>
+<script>(()=>{const wrap=document.querySelector('.navwrap');if(!wrap)return;let queued=false;const update=()=>{queued=false;wrap.classList.toggle('home-scrolled',window.scrollY>8)};const schedule=()=>{if(!queued){queued=true;requestAnimationFrame(update)}};window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('pageshow',update);update()})();</script>
 </body>
 </html>
