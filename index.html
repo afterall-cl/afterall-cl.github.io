@@ -17,7 +17,46 @@ a.bigword{transition:color .2s ease,padding .25s ease}a.bigword:hover{padding-le
 @media(min-width:901px) and (max-width:1150px){.home-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:24px!important}.home-hero h1{font-size:clamp(48px,6vw,76px)!important}}
 @media(max-width:900px){.home-hero{grid-template-columns:minmax(0,1fr)!important;min-height:0!important;gap:24px!important}.home-hero h1{font-size:clamp(48px,9vw,84px)!important}.home-hero>div:last-child{min-height:420px!important}.home-hero>div:last-child>div:nth-child(2){height:370px!important}}
 @media(max-width:700px){.home-hero{padding:40px 16px 24px!important}.home-hero>div:last-child{min-height:350px!important}.home-hero>div:last-child>div:nth-child(2){height:310px!important;gap:22px!important}.home-hero .float{padding:12px!important;width:min(300px,94%)!important}.home-hero .float span[style*="font-size:15px"]{font-size:13px!important}.home-hero .f3{left:0!important}.bento>*{padding:20px!important;min-height:320px!important}.bento a>div{min-width:0}a.bigword{font-size:clamp(36px,9vw,58px)!important;gap:8px!important}a.bigword:hover{padding-left:4px!important}}
-</style></head><body>
+</style><style>
+/* Home industries — editorial cards */
+.home-industries{padding:clamp(42px,5vw,76px) var(--site-inner);border-top:1px solid #E4E4E8;display:flex;flex-direction:column;gap:clamp(24px,3vw,40px)}
+.industries-intro{display:grid;grid-template-columns:1fr 1fr;gap:24px 48px;align-items:end}
+.industries-title{display:flex;flex-direction:column;gap:20px;min-width:0}
+.industries-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'Geist Mono',monospace;font-size:13px;letter-spacing:.1em;color:#4A4A52}
+.industries-eyebrow>span{width:9px;height:9px;background:#D9572B;border-radius:2px;flex:none}
+#ind-t{margin:0;font-size:clamp(36px,4.8vw,64px);font-weight:500;letter-spacing:-.055em;line-height:1.04;max-width:12ch}
+#ind-t>span{background:linear-gradient(105deg,#F07A4A,#D9577E 55%,#8E63E0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.industries-intro>p{margin:0 0 2px;max-width:500px;font-size:clamp(16px,1.35vw,18px);line-height:1.55;color:#4A4A52}
+.industries-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.industry-card{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:36px;min-width:0;min-height:clamp(280px,27vw,390px);padding:clamp(20px,2.5vw,34px);border-radius:22px;border:1px solid transparent;transition:transform .25s ease,box-shadow .25s ease;color:#F4F4F5}
+.industry-card--dark{background:#0B0B0C}
+.industry-card--gradient{background:linear-gradient(155deg,#F07A4A 0%,#D9577E 53%,#8E63E0 100%)}
+.industry-card--light{background:#fff;border-color:#E4E4E8;color:#0B0B0C}
+.industry-card:hover,.industry-card:focus-visible{color:#F4F4F5;transform:translateY(-4px);box-shadow:0 16px 32px rgba(11,11,12,.12)}
+.industry-card--light:hover,.industry-card--light:focus-visible{color:#0B0B0C}
+.industry-art{display:flex;align-items:flex-end;gap:clamp(9px,1vw,14px);height:clamp(92px,11vw,150px);width:max-content;max-width:75%}
+.industry-art>span{display:block;width:clamp(26px,3vw,40px);height:100%;border-radius:999px;background:linear-gradient(90deg,#fff,#D4D4D8);transition:transform .25s ease;transform-origin:bottom}
+.industry-art>span:nth-child(2){height:72%;background:linear-gradient(180deg,#8E63E0,#D9577E 52%,#F07A4A)}
+.industry-art>span:nth-child(3){height:48%;background:#515154}
+.industry-card--gradient .industry-art>span:first-child{height:56%}
+.industry-card--gradient .industry-art>span:nth-child(2){height:100%}
+.industry-card--gradient .industry-art>span:nth-child(3){height:78%;background:rgba(255,255,255,.29)}
+.industry-card--light .industry-art>span:first-child{height:80%;background:#0B0B0C}
+.industry-card--light .industry-art>span:nth-child(2){height:52%}
+.industry-card--light .industry-art>span:nth-child(3){height:100%;background:#E4E4E8}
+.industry-card:hover .industry-art>span:nth-child(2){transform:scaleY(1.08)}
+.industry-arrow{position:absolute;top:clamp(20px,2.5vw,34px);right:clamp(20px,2.5vw,34px);width:22px;height:22px;transition:transform .25s ease}
+.industry-card:hover .industry-arrow{transform:translateX(4px)}
+.industry-copy{display:flex;flex-direction:column;gap:10px}
+.industry-copy h3{margin:0;font-size:clamp(32px,3.6vw,50px);font-weight:500;letter-spacing:-.045em;line-height:1.05;overflow-wrap:anywhere}
+.industry-copy p{margin:0;font-size:clamp(14px,1.15vw,16px);line-height:1.45;color:#D4D4D8}
+.industry-card--gradient .industry-copy p{color:#fff}
+.industry-card--light .industry-copy p{color:#4A4A52}
+@media(max-width:900px){.industries-intro{gap:20px 30px}.industry-card{padding:20px;min-height:280px;gap:28px}.industry-arrow{top:20px;right:20px}.industry-copy h3{font-size:clamp(26px,3.9vw,40px)}}
+@media(max-width:700px){.industries-intro{grid-template-columns:1fr;gap:16px}.industries-title{gap:12px}#ind-t{font-size:clamp(36px,8vw,52px)}.industries-cards{grid-template-columns:1fr;gap:12px}.industry-card{min-height:235px;gap:24px;padding:24px;border-radius:18px}.industry-art{height:100px}.industry-copy h3{font-size:36px}.industry-arrow{top:24px;right:24px}}
+@media(prefers-reduced-motion:reduce){.industry-card,.industry-art>span,.industry-arrow{transition:none}}
+</style>
+</head><body>
 <div class="site-shell" style="background:#F4F4F5;color:#0B0B0C;padding:12px;display:flex;flex-direction:column;gap:12px">
 
   <div style="background:#FFFFFF;border-radius:12px;padding:14px 20px;text-align:center;font-size:15px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap"><span>afterall es parte de lowsignal, junto a mostly.</span><a href="https://lowsignal.cl/" target="_blank" rel="noopener" style="text-decoration:underline">Conócenos</a></div>
@@ -90,10 +129,17 @@ a.bigword{transition:color .2s ease,padding .25s ease}a.bigword:hover{padding-le
     </div>
   </section>
 
-  <section aria-labelledby="ind-t" style="background:#FFFFFF;border-radius:24px;padding:clamp(56px,7vw,104px) clamp(16px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px 80px;align-items:center">
-    <div style="display:flex;flex-direction:column;gap:20px"><span style="display:inline-flex;align-items:center;gap:12px;font-family:'Geist Mono',monospace;font-size:14px;letter-spacing:0.1em;color:#4A4A52"><span style="width:10px;height:10px;border-radius:2px;background:#D9572B"></span>INDUSTRIAS</span><h2 id="ind-t" style="margin:0;font-size:clamp(40px,5vw,72px);font-weight:500;letter-spacing:-0.04em;line-height:1">Hecho para</h2><p style="margin:0;max-width:440px;font-size:18px;line-height:1.55;color:#4A4A52">Agentes que actúan como una extensión de tu equipo, en educación, empresas B2B y marcas B2C.</p></div>
-    <div style="display:flex;flex-direction:column"><a href="/industries#education" class="bigword" style="display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid #D4D4D8;padding:18px 0;font-size:clamp(40px,6vw,88px);font-weight:500;letter-spacing:-0.05em;line-height:1.05;color:#0B0B0C"><span>Educación</span><span aria-hidden="true" style="font-size:0.35em">→</span></a><a href="/industries#b2b" class="bigword" style="display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid #D4D4D8;padding:18px 0;font-size:clamp(40px,6vw,88px);font-weight:500;letter-spacing:-0.05em;line-height:1.05;color:#0B0B0C"><span>B2B</span><span aria-hidden="true" style="font-size:0.35em">→</span></a><a href="/industries#b2c" class="bigword" style="display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid #D4D4D8;padding:18px 0;font-size:clamp(40px,6vw,88px);font-weight:500;letter-spacing:-0.05em;line-height:1.05;color:#0B0B0C"><span>B2C</span><span aria-hidden="true" style="font-size:0.35em">→</span></a></div>
-  </section>
+  <section class="home-industries" aria-labelledby="ind-t">
+  <div class="industries-intro">
+    <div class="industries-title"><span class="industries-eyebrow"><span aria-hidden="true"></span>INDUSTRIAS</span><h2 id="ind-t">Hecho para <span>tu industria</span></h2></div>
+    <p>Agentes que actúan como una extensión de tu equipo, en educación, empresas B2B y marcas B2C.</p>
+  </div>
+  <div class="industries-cards">
+    <a class="industry-card industry-card--dark" href="/industries#education"><div class="industry-art" aria-hidden="true"><span></span><span></span><span></span></div><svg class="industry-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg><div class="industry-copy"><h3>Educación</h3><p>Universidades, colegios, academias y edtech.</p></div></a>
+    <a class="industry-card industry-card--gradient" href="/industries#b2b"><div class="industry-art" aria-hidden="true"><span></span><span></span><span></span></div><svg class="industry-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg><div class="industry-copy"><h3>B2B</h3><p>Servicios, industria y logística.</p></div></a>
+    <a class="industry-card industry-card--light" href="/industries#b2c"><div class="industry-art" aria-hidden="true"><span></span><span></span><span></span></div><svg class="industry-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg><div class="industry-copy"><h3>B2C</h3><p>Retail, e-commerce, salud y turismo.</p></div></a>
+  </div>
+</section>
 
   <section aria-labelledby="human-t" style="position:relative;overflow:hidden;border-radius:24px;background:#0B0B0C;color:#F4F4F5;padding:clamp(80px,10vw,160px) clamp(24px,6vw,96px);display:flex;flex-direction:column;gap:48px">
     <div aria-hidden="true" style="position:absolute;inset:0;background:radial-gradient(ellipse 40% 55% at 15% 112%,rgba(232,103,60,0.75),transparent 70%),radial-gradient(ellipse 40% 60% at 55% 115%,rgba(123,79,208,0.85),transparent 70%),radial-gradient(ellipse 35% 55% at 95% 112%,rgba(47,143,176,0.6),transparent 70%)"></div>
