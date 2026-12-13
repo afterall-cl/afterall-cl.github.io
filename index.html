@@ -68,7 +68,8 @@ button.arrow{transition:background .2s ease,border-color .2s ease}button.arrow:h
 /* Home-only editorial scale and dark navigation. */
 :root{--home-gutter:clamp(24px,6vw,112px);--home-max:1440px}
 body{overflow-x:clip}
-.navwrap{padding-inline:var(--home-gutter)!important;max-width:var(--home-max)!important;z-index:1000!important}
+.navwrap{padding-inline:calc(var(--home-gutter) - clamp(8px,1.65vw,24px))!important;max-width:var(--home-max)!important;z-index:1000!important}
+@media(max-width:700px){.navwrap{padding-inline:calc(var(--home-gutter) - 8px)!important}}
 .pnav.site-nav{min-height:64px;padding:12px 12px 12px 24px!important;position:relative!important;top:auto!important;color:#F4F4F5!important;border:1px solid rgba(255,255,255,.15)!important}
 .pnav.site-nav{transition:border-color .3s ease,box-shadow .3s ease}
 .pnav.site-nav::before,.pnav.site-nav.is-glass::before{background:linear-gradient(140deg,rgba(40,40,45,.78),rgba(18,18,22,.65))!important;backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);transition:background .3s ease,backdrop-filter .3s ease,-webkit-backdrop-filter .3s ease}
