@@ -58,3 +58,17 @@ html{scroll-behavior:smooth}body{overflow-x:hidden}img{max-width:100%}section[id
  .solution-nav-panel{box-shadow:none}
  .site-nav .nav-links .solution-nav-panel a{padding:10px 12px}
 }
+
+/* Keep the dropdown outside the glass surface and above every page section. */
+.site-nav{z-index:1000!important;overflow:visible!important;isolation:isolate;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:transparent!important}
+.site-nav.is-glass{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:transparent!important}
+.site-nav::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;background:rgba(244,244,245,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:background .3s ease}
+.site-nav.is-glass::before{background:linear-gradient(120deg,rgba(22,22,25,.76),rgba(11,11,14,.64) 55%,rgba(25,24,30,.70));backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%)}
+.site-nav.is-glass.menu-open::before{background:rgba(16,16,19,.95)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.site-nav::before{background:#f4f4f5}.site-nav.is-glass::before{background:#18181b}}
+.site-nav .nav-links,.solution-nav-group{overflow:visible}
+.solution-nav-trigger{flex-shrink:0;color:inherit}
+.solution-nav-menu{z-index:1001;top:calc(100% - 1px);transform:none;transition:opacity .15s ease,visibility .15s}
+.solution-nav-panel{max-height:var(--solution-menu-space,calc(100dvh - 120px));overflow-y:auto;overscroll-behavior:contain}
+@media(min-width:701px){.site-nav .nav-links{gap:clamp(12px,2.4vw,32px)!important;flex-wrap:nowrap!important}.site-nav{gap:clamp(10px,2vw,24px)!important}.site-nav>a:first-child,.site-nav>div:last-child{flex-shrink:0}}
+@media(max-width:700px){.site-nav.menu-open .nav-links{max-height:var(--mobile-nav-space,calc(100dvh - 100px));overflow-y:auto;overscroll-behavior:contain;min-height:0}.solution-nav-panel{max-height:none;overflow:visible}.site-nav .solution-nav-menu{padding-top:0}}
