@@ -152,10 +152,6 @@ html,body{background:#0A0A0B;color:#F4F4F5;overflow-x:clip}
 <style id="afterall-demo-motion">
 /* Demo-only motion: stable layout, progressive enhancement, no external library. */
 .demo-stage{isolation:isolate}
-.demo-stage .demo-replay{position:absolute;left:18px;top:18px;z-index:3;display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:6px 10px;background:rgba(12,12,15,.36);color:#C4C4CC;font:500 11px 'Geist Mono',monospace;cursor:pointer;transition:background .2s,color .2s}
-.demo-stage .demo-replay:hover,.demo-stage .demo-replay:focus-visible{background:rgba(255,255,255,.12);color:#fff}
-.demo-stage .demo-replay svg{width:12px;height:12px;flex:none}
-.demo-stage .demo-replay:focus-visible{outline:2px solid #F59A73;outline-offset:3px}
 .demo-playing .demo-row{animation:agentRow 1.15s ease both;animation-delay:calc(var(--demo-i)*.48s)}
 .demo-playing .demo-status{animation:agentStatus .48s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--demo-i)*.48s + .38s)}
 .demo-playing .demo-metric{animation:demoReveal .62s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(2.7s + var(--demo-i)*.2s)}
@@ -176,8 +172,8 @@ html,body{background:#0A0A0B;color:#F4F4F5;overflow-x:clip}
 @keyframes demoDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes demoBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes demoResult{0%{opacity:.1;transform:translateY(6px)}55%{opacity:1;transform:translateY(0);filter:brightness(1.35)}100%{opacity:1;transform:none;filter:none}}
-@media(max-width:700px){.demo-stage .demo-replay{left:12px;top:14px}.demo-stage>span[style*="top:18px"]{right:12px!important;top:14px!important}.demo-stage{padding-top:48px!important}}
-@media(prefers-reduced-motion:reduce){.demo-stage .demo-replay{display:none}.demo-playing .demo-row,.demo-playing .demo-status,.demo-playing .demo-metric,.demo-playing .demo-message,.demo-playing .demo-agent>span,.demo-playing .demo-result{animation:none!important;opacity:1!important;transform:none!important}.demo-playing .demo-agent::before{display:none}.demo-playing .demo-chart{stroke-dashoffset:0!important}.demo-playing .demo-bar{transform:none!important}}
+@media(max-width:700px){.demo-stage>span[style*="top:18px"]{right:12px!important;top:14px!important}.demo-stage{padding-top:48px!important}}
+@media(prefers-reduced-motion:reduce){.demo-playing .demo-row,.demo-playing .demo-status,.demo-playing .demo-metric,.demo-playing .demo-message,.demo-playing .demo-agent>span,.demo-playing .demo-result{animation:none!important;opacity:1!important;transform:none!important}.demo-playing .demo-agent::before{display:none}.demo-playing .demo-chart{stroke-dashoffset:0!important}.demo-playing .demo-bar{transform:none!important}}
 </style>
 </head>
 <body>
@@ -267,12 +263,8 @@ html,body{background:#0A0A0B;color:#F4F4F5;overflow-x:clip}
  const panels=[];
  function tag(el,cls,i){if(!el)return;el.classList.add(cls);if(i!==undefined)el.style.setProperty('--demo-i',i)}
  function play(panel){if(reduced.matches)return;panel.classList.remove('demo-playing');void panel.offsetWidth;panel.classList.add('demo-playing')}
- function register(panel,label,replay=true){
+ function register(panel){
   if(!panel)return;panel.classList.add('demo-stage');panels.push(panel);
-  if(!replay)return;
-  const b=document.createElement('button');b.type='button';b.className='demo-replay';b.setAttribute('aria-label','Repetir animación: '+label);
-  b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg><span>Repetir</span>';
-  b.addEventListener('click',()=>play(panel));panel.appendChild(b);
  }
  const inbox=getPanel(hero);
  if(inbox){
@@ -306,13 +298,24 @@ html,body{background:#0A0A0B;color:#F4F4F5;overflow-x:clip}
    if(result){tag(result,'demo-result');result.style.setProperty('--demo-delay',(.25+i*.25)+'s');register(card,'caso por industria',false)}
   });
  }
+ const visible=new Set(),timers=new Map();
+ function stop(panel){if(timers.has(panel)){clearInterval(timers.get(panel));timers.delete(panel)}panel.classList.remove('demo-playing')}
+ function sync(panel){
+  if(!visible.has(panel)||document.hidden||reduced.matches){stop(panel);return}
+  if(timers.has(panel))return;
+  play(panel);
+  const cycle=panel===chatPanel?9000:panel===inbox?7500:panel===graph?6500:8000;
+  timers.set(panel,setInterval(()=>play(panel),cycle));
+ }
  if('IntersectionObserver' in window){
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
-   if(entry.isIntersecting){play(entry.target);observer.unobserve(entry.target)}
-  }),{threshold:.25});
+   if(entry.isIntersecting)visible.add(entry.target);else visible.delete(entry.target);
+   sync(entry.target);
+  }),{threshold:.15});
   panels.forEach(panel=>observer.observe(panel));
- }else if(!reduced.matches){panels.forEach(play)}
- reduced.addEventListener?.('change',()=>{if(reduced.matches)panels.forEach(p=>p.classList.remove('demo-playing'))});
+ }else{panels.forEach(panel=>{visible.add(panel);sync(panel)})}
+ document.addEventListener('visibilitychange',()=>panels.forEach(sync));
+ reduced.addEventListener?.('change',()=>panels.forEach(sync));
 })();
 </script>
 </body>
