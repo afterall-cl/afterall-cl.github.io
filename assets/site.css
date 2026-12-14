@@ -111,3 +111,6 @@ body>.site-shell>section[style*="display:grid"]>div{min-width:0}
 /* Shared footer email hover */
 #footer a[href^="mailto:"]{transition:color .25s ease,text-decoration-color .25s ease}
 #footer a[href^="mailto:"]:is(:hover,:focus-visible){color:#F07A4A!important;text-decoration-color:#F07A4A!important}
+
+/* One accessible Solutions trigger: the label and chevron share a hit target. */
+.solution-nav-group .solution-nav-trigger{width:auto;height:30px;gap:7px;padding:0;background:transparent;border:0;color:inherit;font:inherit;white-space:nowrap;justify-content:flex-start;cursor:pointer}.solution-nav-group .solution-nav-trigger svg{flex:none;width:10px;height:10px}.site-nav.is-glass .solution-nav-trigger{color:#f4f4f5!important}.site-nav.is-glass .solution-nav-trigger:hover,.site-nav.is-glass .solution-nav-trigger:focus-visible{color:#ffad94!important}.pnav.site-nav .solution-nav-trigger{color:#F4F4F5}@media(max-width:700px){.solution-nav-group .solution-nav-trigger{width:100%;height:auto;min-height:44px;padding:12px 4px;justify-content:space-between}}
