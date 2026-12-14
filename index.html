@@ -406,5 +406,6 @@ document.addEventListener('DOMContentLoaded',()=>{
 <script>
 (()=>{const wrap=document.querySelector('.navwrap');if(!wrap)return;let queued=false;const update=()=>{queued=false;wrap.classList.toggle('home-scrolled',window.scrollY>8)};const schedule=()=>{if(!queued){queued=true;requestAnimationFrame(update)}};window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('pageshow',update);update()})();
 </script>
+<script src="https://afterall-agente.afterall-ia.workers.dev/agente.js" defer></script>
 </body>
 </html>
